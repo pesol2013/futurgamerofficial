@@ -569,3 +569,13 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
 .contatore-visite .cv-num { color: #fff; font-weight: 700; font-size: 1rem; text-shadow: var(--glow); }
 .contatore-visite .cv-occhio { filter: drop-shadow(0 0 4px var(--neon)); }
 @media (max-width: 600px) { .contatore-visite { right: 10px; bottom: 10px; font-size: .75rem; padding: .35rem .7rem; } }
+
+/* Disegni originali dei componenti (al posto della foto) */
+.componente .disegno-comp {
+  margin: -1.2rem -1.2rem .9rem; aspect-ratio: 16/10; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 45%, rgba(192, 75, 255, .22), #0c0815 70%);
+  border-bottom: 1px solid var(--bordo); border-radius: inherit; border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+  color: var(--neon-chiaro);
+}
+.componente .disegno-comp svg { width: 62%; max-height: 80%; filter: drop-shadow(0 0 6px var(--neon)); transition: transform .3s; }
+.componente:hover .disegno-comp svg { transform: scale(1.06); }

@@ -392,6 +392,39 @@
   }
 
   /* ---------- SETUP ---------- */
+  /* ---------- disegni originali dei componenti (quando non c'è una foto vera) ---------- */
+  var DISEGNI = {
+    cpu: '<rect x="38" y="18" width="44" height="44" rx="4"/><rect x="48" y="28" width="24" height="24" rx="2"/><path d="M44 12v6M52 12v6M60 12v6M68 12v6M76 12v6M44 62v6M52 62v6M60 62v6M68 62v6M76 62v6M32 24h6M32 32h6M32 40h6M32 48h6M32 56h6M82 24h6M82 32h6M82 40h6M82 48h6M82 56h6"/>',
+    gpu: '<rect x="14" y="22" width="92" height="34" rx="5"/><circle cx="40" cy="39" r="12"/><circle cx="80" cy="39" r="12"/><path d="M40 27v24M28 39h24M80 27v24M68 39h24M20 56v6h40v-6"/>',
+    mobo: '<rect x="22" y="10" width="76" height="60" rx="4"/><rect x="32" y="20" width="20" height="20" rx="2"/><path d="M62 18v26M68 18v26M74 18v26M80 18v26"/><rect x="30" y="50" width="56" height="5" rx="1"/><rect x="30" y="60" width="56" height="5" rx="1"/>',
+    ram: '<rect x="12" y="26" width="96" height="26" rx="3"/><path d="M22 32h12v12H22zM40 32h12v12H40zM68 32h12v12H68zM86 32h12v12H86zM58 52v-6M18 52v6M26 52v6M34 52v6M42 52v6M74 52v6M82 52v6M90 52v6M98 52v6"/>',
+    ssd: '<rect x="14" y="30" width="92" height="20" rx="3"/><path d="M20 36h20v8H20zM46 36h16v8H46zM68 36h16v8H68zM100 33v14"/><circle cx="92" cy="40" r="2"/>',
+    os: '<rect x="30" y="14" width="27" height="25"/><rect x="63" y="14" width="27" height="25"/><rect x="30" y="45" width="27" height="25"/><rect x="63" y="45" width="27" height="25"/>',
+    psu: '<rect x="22" y="16" width="76" height="50" rx="4"/><circle cx="60" cy="41" r="18"/><path d="M60 23v36M42 41h36M47 28l26 26M73 28L47 54"/><path d="M90 22l-4 8h6l-4 8" stroke-width="2.5"/>',
+    monitor: '<rect x="16" y="10" width="88" height="50" rx="4"/><path d="M52 60l-4 10h24l-4-10M40 70h40"/><path d="M26 48l14-14 10 8 16-18 14 12" opacity=".7"/>',
+    mouse: '<path d="M60 10c-15 0-24 12-24 28v12c0 12 10 22 24 22s24-10 24-22V38c0-16-9-28-24-28z"/><path d="M60 10v22M36 32h48"/><rect x="57" y="18" width="6" height="9" rx="3"/>',
+    cuffie: '<path d="M30 50V40a30 30 0 0 1 60 0v10"/><rect x="22" y="46" width="16" height="24" rx="6"/><rect x="82" y="46" width="16" height="24" rx="6"/><path d="M30 70c0 4 6 6 14 6"/>',
+    mic: '<rect x="48" y="8" width="24" height="40" rx="12"/><path d="M38 36a22 22 0 0 0 44 0M60 58v12M46 72h28M52 20h16M52 28h16M52 36h16"/>',
+    webcam: '<circle cx="60" cy="34" r="22"/><circle cx="60" cy="34" r="10"/><circle cx="60" cy="34" r="3"/><path d="M48 62l-6 10h36l-6-10"/><circle cx="78" cy="18" r="2"/>',
+    capture: '<rect x="20" y="24" width="80" height="32" rx="6"/><path d="M8 40h12M100 40h12"/><circle cx="84" cy="40" r="4"/><path d="M32 34l10 6-10 6z"/>',
+    audio: '<path d="M14 40h8l6-16 8 32 8-40 8 48 8-36 8 24 8-12 8 8 6-8h12"/>',
+    soundbar: '<rect x="10" y="30" width="100" height="20" rx="6"/><circle cx="26" cy="40" r="5"/><circle cx="94" cy="40" r="5"/><path d="M40 40h40" stroke-dasharray="2 4"/>',
+    speaker: '<rect x="28" y="22" width="64" height="36" rx="18"/><circle cx="60" cy="40" r="10"/><circle cx="60" cy="40" r="3"/>',
+    case: '<rect x="34" y="8" width="52" height="64" rx="4"/><rect x="40" y="14" width="40" height="40" rx="2"/><circle cx="60" cy="34" r="12"/><path d="M42 62h10M68 62h10"/>'
+  };
+  function tipoComponente(nome) {
+    var n = (nome || "").toLowerCase();
+    var mappa = [["processore","cpu"],["scheda video","gpu"],["scheda madre","mobo"],["ram","ram"],["archiviazione","ssd"],["sistema operativo","os"],
+      ["alimentatore","psu"],["monitor","monitor"],["mouse","mouse"],["cuffie","cuffie"],["microfono","mic"],["webcam","webcam"],["acquisizione","capture"],
+      ["soundbar","soundbar"],["speaker","speaker"],["case","case"],["raffreddamento","psu"]];
+    for (var i = 0; i < mappa.length; i++) if (n.indexOf(mappa[i][0]) >= 0) return mappa[i][1];
+    return "audio";
+  }
+  function disegnoComponente(c) {
+    return '<div class="disegno-comp" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      DISEGNI[tipoComponente(c.nome)] + "</svg></div>";
+  }
+
   function renderSetup() {
     var el = $("#setup-categorie");
     if (!el) return;
@@ -409,7 +442,7 @@
       return '<section class="categoria-setup"><h2><span aria-hidden="true">' + esc(cat.icona) + "</span>" + esc(cat.titolo) + '</h2><div class="griglia">' +
         cat.componenti.map(function (c) {
           var src = sicuro(c.foto);
-          return '<article class="card componente rivela">' + (src ? '<img class="foto-comp" src="' + esc(src) + '" alt="' + esc(c.valore) + '" loading="lazy">' : "") +
+          return '<article class="card componente rivela">' + (src ? '<img class="foto-comp" src="' + esc(src) + '" alt="' + esc(c.valore) + '" loading="lazy">' : (c.valore ? disegnoComponente(c) : "")) +
             '<span class="tipo">' + esc(c.nome) + "</span>" +
             '<span class="modello' + (c.valore ? "" : " vuoto") + '">' + esc(c.valore || "Da completare") + "</span>" +
             (c.dettaglio ? '<span class="dettaglio">' + esc(c.dettaglio) + "</span>" : "") +
