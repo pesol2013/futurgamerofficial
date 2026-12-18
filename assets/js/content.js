@@ -285,8 +285,8 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
           { nome: "Archiviazione", valore: "WD_BLACK SN850X", dettaglio: "SSD NVMe 2 TB", stato: "", foto: "" },
           { nome: "Sistema operativo", valore: "Windows 11 Home", dettaglio: "", stato: "", foto: "" },
           { nome: "Alimentatore", valore: "1600W Gold", dettaglio: "", stato: "da confermare", foto: "" },
-          { nome: "Case", valore: "", dettaglio: "", stato: "da confermare", foto: "" },
-          { nome: "Raffreddamento", valore: "", dettaglio: "", stato: "da confermare", foto: "" },
+          { nome: "Case", valore: "Lian Li O11 Dynamic", dettaglio: "Illuminazione RGB (Razer Chroma)", stato: "", foto: "" },
+          { nome: "Raffreddamento", valore: "Razer Hanbo AIO 360 mm", dettaglio: "Liquido all-in-one · 3 ventole RGB", stato: "", foto: "" },
           { nome: "Altre unità di archiviazione", valore: "", dettaglio: "", stato: "da confermare", foto: "" }
         ]
       },
