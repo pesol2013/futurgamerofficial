@@ -151,6 +151,13 @@
   }
 
   /* ---------- HOME ---------- */
+  function mostraTrailerLive() {
+    var sez = $("#live-trailer"), L = S.live || {};
+    if (!sez) return;
+    if (!sicuro(L.trailer)) { sez.hidden = true; return; }
+    $("#live-trailer-titolo").textContent = L.titoloTrailer || "Trailer";
+    $("#live-trailer-box").innerHTML = '<video src="' + esc(L.trailer) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(L.titoloTrailer) + '"></video>';
+  }
   function renderHome() {
     var el = $("#hero-home");
     if (!el) return;
@@ -596,6 +603,7 @@
   header();
   footer();
   renderHome();
+  mostraTrailerLive();
   renderProssimeLive();
   renderOrari();
   renderGiochi();

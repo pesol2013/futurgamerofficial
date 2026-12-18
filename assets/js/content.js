@@ -216,6 +216,9 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
 
   /* ---------------- LIVE ---------------- */
   live: {
+    /* Trailer mostrato in cima alla pagina Live ("" per nasconderlo) */
+    trailer: "assets/video/ritorno-twitch.mp4",
+    titoloTrailer: "Il mio ritorno su Twitch",
     presentazione: "🌟 FuturGamer su Twitch: ogni giorno live epiche! 🌟🎮\n\nUnisciti al viaggio nel gaming più adrenalinico! Dal lunedì alla domenica, mattina, pomeriggio e sera, vivi gameplay mozzafiato e vibrazioni di community uniche.\n\nSegui il canale e diventa parte della leggenda!",
     segnaposto: "Racconta come sono le tue dirette: che atmosfera trovi, cosa giochi, come partecipa la chat."
   },
@@ -227,8 +230,8 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
      categoria: "trailer", "promo" oppure "clip".
      Esempio: { tipo: "tiktok", id: "7300000000000000000", titolo: "Clip epica", categoria: "clip" } */
   video: [
+    { tipo: "file", id: "assets/video/ritorno-twitch.mp4", titolo: "Il mio ritorno su Twitch", categoria: "trailer" },
     { tipo: "file", id: "assets/video/ritorno.mp4", titolo: "Il ritorno di FuturGamerOfficial e la nuova app", categoria: "trailer" }
-    /* Il trailer di Twitch, appena pronto, si aggiunge qui con una nuova riga. */
   ],
 
   /* ---------------- ARCHIVIO VIDEO (pagina "Archivio") ----------------
