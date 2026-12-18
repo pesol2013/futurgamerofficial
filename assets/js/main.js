@@ -445,7 +445,7 @@
           return '<article class="card componente rivela">' + (src ? '<img class="foto-comp" src="' + esc(src) + '" alt="' + esc(c.valore) + '" loading="lazy">' : (c.valore ? disegnoComponente(c) : "")) +
             '<span class="tipo">' + esc(c.nome) + "</span>" +
             '<span class="modello' + (c.valore ? "" : " vuoto") + '">' + esc(c.valore || "Da completare") + "</span>" +
-            (c.dettaglio ? '<span class="dettaglio">' + esc(c.dettaglio) + "</span>" : "") +
+            (c.dettaglio ? '<span class="dettaglio">' + esc(c.dettaglio) + "</span>" : "") + (c.crediti ? '<a class="crediti-foto" href="' + esc(sicuro(c.creditiLink) || "#") + '" target="_blank" rel="noopener">' + esc(c.crediti) + "</a>" : "") +
             (c.stato ? '<span><span class="etichetta attenzione">' + esc(c.stato) + "</span></span>" : "") + "</article>";
         }).join("") + "</div></section>";
     }).join("");

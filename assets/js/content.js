@@ -272,9 +272,9 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
   setup: {
     introduzione: "La postazione da cui nascono le live di FuturGamerOfficial.",
     fotoPostazione: [
-      { foto: "", didascalia: "La postazione completa" },
-      { foto: "", didascalia: "Il PC" },
-      { foto: "", didascalia: "Periferiche e streaming" }
+      { foto: "assets/img/setup/postazione-completa.jpg", didascalia: "La postazione completa" },
+      { foto: "assets/img/setup/postazione-pc.jpg", didascalia: "Il PC" },
+      { foto: "assets/img/setup/postazione-periferiche.jpg", didascalia: "Periferiche e streaming" }
     ],
     categorie: [
       {
@@ -305,7 +305,8 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
         titolo: "Periferiche",
         icona: "🖱️",
         componenti: [
-          { nome: "Mouse", valore: "Razer Basilisk V3", dettaglio: "", stato: "", foto: "" },
+          { nome: "Mouse", valore: "Razer Basilisk V3", dettaglio: "", stato: "", foto: "assets/img/setup/mouse-razer-basilisk-v3.jpg",
+          crediti: "Foto: Chaddy, Wikimedia Commons, CC BY-SA 4.0", creditiLink: "https://commons.wikimedia.org/wiki/File:Razer_Basilisk_V3_1.jpg" },
           { nome: "Cuffie", valore: "SteelSeries Arctis Nova Pro Wireless", dettaglio: "", stato: "", foto: "" }
         ]
       },
