@@ -494,3 +494,7 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
 .gioco-punti { background: rgba(12, 8, 21, .7); padding: .2rem .6rem; border-radius: 999px; border: 1px solid var(--bordo); font-size: .9rem; }
 .gioco-hud.spento .gioco-punti { display: none; }
 .gioco-hud.spento .gioco-toggle { opacity: .45; filter: grayscale(1); box-shadow: none; }
+
+/* Logo rotondo come su Twitch (immagine originale, solo ritagliata a cerchio) */
+.hero-logo { border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px rgba(192, 75, 255, .8), 0 0 40px rgba(192, 75, 255, .55); }
+.brand-logo { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px rgba(192, 75, 255, .7); }

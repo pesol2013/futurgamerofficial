@@ -11,6 +11,8 @@
   if (S.giocoSfondo === false) return;
   var ridotto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (ridotto) return;
+  /* solo su PC: su telefono/tablet il gioco non parte (schermo piccolo, niente mouse) */
+  if (window.matchMedia && (window.matchMedia("(max-width: 820px)").matches || window.matchMedia("(hover: none)").matches)) return;
 
   var CHIAVE = "fgo-gioco-sfondo";
   var attivo = true;

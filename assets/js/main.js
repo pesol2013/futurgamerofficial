@@ -81,7 +81,7 @@
   function logoMenu() {
     var L = S.logo || {};
     return '<img class="brand-logo" src="' + esc(L.menu) + '" alt="' + esc(L.testoAlternativo || S.nome) +
-      '" width="160" height="42" decoding="async" data-segnaposto="menu" hidden>' +
+      '" width="42" height="42" decoding="async" data-segnaposto="menu" hidden>' +
       '<span class="brand-logo-segnaposto" aria-hidden="true">FG</span>';
   }
 

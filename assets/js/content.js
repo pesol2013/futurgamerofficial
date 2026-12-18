@@ -29,8 +29,8 @@ window.SITE = {
      originali, senza modifiche. Finché il file non c'è, il sito
      mostra uno spazio riservato. */
   logo: {
-    home: "assets/img/logo/logo.png",
-    menu: "assets/img/logo/logo-menu.png",
+    home: "assets/img/logo/logo.webp",
+    menu: "assets/img/logo/logo.webp",
     testoAlternativo: "Logo FuturGamerOfficial"
   },
 
