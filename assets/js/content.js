@@ -62,7 +62,10 @@ window.SITE = {
     sottotitolo: "Live su Twitch · Clip su TikTok · Community su Discord",
     /* Video del ritorno mostrato in homepage ("" per nasconderlo) */
     videoRitorno: "assets/video/ritorno.mp4",
-    titoloVideo: "Il ritorno di FuturGamerOfficial e la nuova app"
+    titoloVideo: "Il ritorno di FuturGamerOfficial e la nuova app",
+    /* Secondo video in homepage, sotto il primo ("" per nasconderlo) */
+    videoSecondo: "assets/video/ritorno-twitch.mp4",
+    titoloVideoSecondo: "Il mio ritorno su Twitch"
   },
 
   /* ---------------- PROSSIME LIVE / CALENDARIO ----------------

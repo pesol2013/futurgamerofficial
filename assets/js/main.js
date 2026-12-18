@@ -182,6 +182,13 @@
         $("#video-ritorno-box").innerHTML = '<video src="' + esc(H.videoRitorno) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideo) + '"></video>';
       } else vr.hidden = true;
     }
+    var v2 = $("#video-secondo");
+    if (v2) {
+      if (sicuro(H.videoSecondo)) {
+        $("#video-secondo-titolo").textContent = H.titoloVideoSecondo || "Video";
+        $("#video-secondo-box").innerHTML = '<video src="' + esc(H.videoSecondo) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideoSecondo) + '"></video>';
+      } else v2.hidden = true;
+    }
     var pres = $("#presentazione-testo");
     if (pres) pres.innerHTML = "<h2>" + esc(H.titoloPresentazione) + "</h2>" + paragrafi(H.presentazione || "");
   }
