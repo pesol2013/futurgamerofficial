@@ -38,7 +38,8 @@ window.SITE = {
   social: {
     twitch:  { nome: "Twitch",  url: "https://www.twitch.tv/futurgamerofficial/", azione: "Seguimi su Twitch" },
     tiktok:  { nome: "TikTok",  url: "https://www.tiktok.com/@futurgamerofficial", azione: "Guarda su TikTok" },
-    discord: { nome: "Discord", url: "https://discord.gg/H85rakd9sg",              azione: "Entra nel Discord" },
+    /* Il TUO server Discord (community delle live). Quello della Legio è in starCitizen.org.discord */
+    discord: { nome: "Discord Twitch", url: "https://discord.gg/hHhvmrtYf",       azione: "Discord Twitch" },
     /* YouTube: quando apri il canale, scrivi qui l'indirizzo (es. "https://www.youtube.com/@...") */
     youtube: { nome: "YouTube", url: "", azione: "Iscriviti su YouTube" }
   },
