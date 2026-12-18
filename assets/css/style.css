@@ -370,7 +370,7 @@ body.is-live .live-badge { display: inline-flex; }
 .componente .modello { font-family: var(--font-titoli); font-size: 1.25rem; font-weight: 700; color: #fff; line-height: 1.25; overflow-wrap: anywhere; }
 .componente .dettaglio { color: var(--testo-2); font-size: .95rem; }
 .componente .modello.vuoto { color: var(--argento-scuro); font-style: italic; font-weight: 500; }
-.componente .foto-comp { margin: -1.2rem -1.2rem .8rem; aspect-ratio: 16/10; object-fit: cover; }
+.componente .foto-comp { margin: -1.2rem -1.2rem .8rem; width: calc(100% + 2.4rem); max-width: none; aspect-ratio: 16/10; object-fit: contain; background: #0c0815; padding: .6rem; }
 .spec-in-evidenza { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); margin-bottom: 2.4rem; }
 .spec-in-evidenza .card { text-align: center; }
 .spec-in-evidenza .valore { font-family: var(--font-titoli); font-size: clamp(1.4rem, 3.4vw, 1.8rem); font-weight: 800; color: #fff; text-shadow: var(--glow); line-height: 1.2; }
