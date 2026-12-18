@@ -47,6 +47,7 @@
     youtube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
   };
+  ICONE.discordOrg = ICONE.discord;
 
   function bottoneSocial(chiave, extraClasse) {
     var s = (S.social || {})[chiave];
@@ -60,7 +61,7 @@
       '</span><span class="sr-only"> (si apre in una nuova scheda)</span></a>';
   }
   function bottoniSocialPrincipali() {
-    return '<div class="gruppo-btn">' + bottoneSocial("twitch") + bottoneSocial("tiktok") + bottoneSocial("discord") + "</div>";
+    return '<div class="gruppo-btn">' + bottoneSocial("twitch") + bottoneSocial("tiktok") + bottoneSocial("discord") + bottoneSocial("discordOrg") + "</div>";
   }
 
   /* ---------- menu ---------- */
@@ -125,13 +126,13 @@
           "<div><p class=\"brand-nome\" style=\"font-size:1.3rem;margin-bottom:.3rem\">Futur<b>Gamer</b>Official</p>" +
             '<p class="footer-motto">' + esc(S.motto) + "</p>" +
             '<p style="color:var(--testo-2);font-size:.95rem">' + esc(S.descrizioneBreve) + "</p>" +
-            '<div class="social-icone">' + ["twitch", "tiktok", "discord", "youtube"].map(function (k) {
+            '<div class="social-icone">' + ["twitch", "tiktok", "discord", "discordOrg", "youtube"].map(function (k) {
               var s = S.social[k];
               if (!s || !s.url) return "";
               return '<a class="btn-' + k + '" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(s.nome) + ' (nuova scheda)">' + ICONE[k] + "</a>";
             }).join("") + "</div></div>" +
           '<nav aria-label="Pagine"><h2>Pagine</h2><ul>' + MENU.map(function (m) { return '<li><a href="' + m[0] + '">' + m[1] + "</a></li>"; }).join("") + "</ul></nav>" +
-          '<div><h2>Seguimi</h2><ul>' + ["twitch", "tiktok", "discord", "youtube"].map(function (k) {
+          '<div><h2>Seguimi</h2><ul>' + ["twitch", "tiktok", "discord", "discordOrg", "youtube"].map(function (k) {
               var s = S.social[k];
               if (!s) return "";
               return s.url ? '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.nome) + "</a></li>" : '<li style="color:var(--argento-scuro)">' + esc(s.nome) + " · in arrivo</li>";
@@ -444,7 +445,7 @@
     if (p) p.innerHTML = o.presentazione && String(o.presentazione).trim() ? '<div class="storia-testo">' + testoFormattato(o.presentazione) + "</div>" : testoOSegnaposto("", o.segnaposto);
     $$("[data-org-link]").forEach(function (el) {
       var h = "";
-      if (sicuro(o.discord)) h += '<a class="btn btn-social btn-discord" href="' + esc(o.discord) + '" target="_blank" rel="noopener noreferrer">' + ICONE.discord + "<span>Entra nella Legione</span>" + '<span class="sr-only"> (Discord, nuova scheda)</span></a>';
+      if (sicuro(o.discord)) h += '<a class="btn btn-social btn-discordOrg" href="' + esc(o.discord) + '" target="_blank" rel="noopener noreferrer">' + ICONE.discord + "<span>Discord Org · Entra nella Legione</span>" + '<span class="sr-only"> (Discord, nuova scheda)</span></a>';
       h += sicuro(o.linkSito)
         ? '<a class="btn btn-primario" href="' + esc(o.linkSito) + '"' + attrLink(o.linkSito) + ">🛡️ <span>Sito della org " + esc(o.nome) + "</span>" + (esterno(o.linkSito) ? '<span class="sr-only"> (nuova scheda)</span>' : "") + "</a>"
         : '<span class="btn btn-contorno disattivato" aria-disabled="true">🛡️ <span>Sito della org · link in arrivo</span></span>';
