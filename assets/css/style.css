@@ -526,3 +526,34 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
 @keyframes riflesso { 0%, 55% { left: -60%; } 100% { left: 130%; } }
 .social-icone .btn-discordOrg { animation: none; }
 .social-icone .btn-discordOrg::after { display: none; }
+
+/* ================= TUTTI I PULSANTI SOCIAL: stile "Org" (bagliore che pulsa + riflesso), ognuno col suo colore ================= */
+.btn-twitch     { --brand: #9146ff; --brand-testo: #e9dcff; }
+.btn-tiktok     { --brand: #fe2c55; --brand-testo: #ffd9e1; }
+.btn-discord    { --brand: #5865f2; --brand-testo: #dfe2ff; }
+.btn-discordOrg { --brand: #f0b23a; --brand-testo: #ffe7b0; }
+.btn-youtube    { --brand: #ff0033; --brand-testo: #ffd6dd; }
+.gruppo-btn .btn-social, .card .btn-social, .cta-banner .btn-social, [data-social] .btn-social {
+  overflow: hidden; color: var(--brand-testo); border: 2px solid color-mix(in srgb, var(--brand) 85%, transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--brand) 32%, #0c0815), color-mix(in srgb, var(--brand) 10%, #05030a));
+  animation: pulsa-brand 2.4s ease-in-out infinite;
+}
+.gruppo-btn .btn-social svg, .card .btn-social svg, .cta-banner .btn-social svg { color: var(--brand); }
+.gruppo-btn .btn-social::after, .card .btn-social::after, .cta-banner .btn-social::after, [data-social] .btn-social::after {
+  content: ""; position: absolute; top: -20%; bottom: -20%; width: 40%; left: -60%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-20deg);
+  animation: riflesso 3.2s ease-in-out infinite; pointer-events: none;
+}
+.gruppo-btn .btn-social:hover, .card .btn-social:hover, .cta-banner .btn-social:hover, [data-social] .btn-social:hover {
+  background: linear-gradient(135deg, var(--brand), color-mix(in srgb, var(--brand) 60%, #000)); color: #fff;
+}
+.gruppo-btn .btn-social:hover svg, .card .btn-social:hover svg { color: #fff; }
+.btn-discordOrg:hover, .btn-discordOrg:hover svg { color: #1a0f00 !important; }
+/* pulsazioni sfalsate, così non lampeggiano tutti insieme */
+.btn-tiktok, .btn-tiktok::after { animation-delay: .4s !important; }
+.btn-discord, .btn-discord::after { animation-delay: .8s !important; }
+.btn-discordOrg, .btn-discordOrg::after { animation-delay: 1.2s !important; }
+@keyframes pulsa-brand {
+  0%, 100% { box-shadow: 0 0 8px color-mix(in srgb, var(--brand) 45%, transparent); }
+  50% { box-shadow: 0 0 22px color-mix(in srgb, var(--brand) 90%, transparent), 0 0 44px color-mix(in srgb, var(--brand) 35%, transparent); }
+}
