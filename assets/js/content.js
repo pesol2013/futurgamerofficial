@@ -314,9 +314,10 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
         titolo: "Streaming",
         icona: "🎙️",
         componenti: [
-          { nome: "Microfono", valore: "Razer Seiren V3 Mini", dettaglio: "", stato: "", foto: "" },
-          { nome: "Webcam", valore: "Razer Kiyo", dettaglio: "", stato: "", foto: "" },
+          { nome: "Microfono", valore: "Razer Seiren V3 Mini", dettaglio: "", stato: "", foto: "assets/img/setup/microfono-seiren.jpg" },
+          { nome: "Webcam", valore: "Razer Kiyo", dettaglio: "Con luce ad anello integrata", stato: "", foto: "assets/img/setup/webcam-razer-kiyo.jpg" },
           { nome: "Scheda di acquisizione", valore: "Elgato Game Capture Neo", dettaglio: "", stato: "", foto: "" },
+          { nome: "Controller per le live", valore: "Elgato Stream Deck", dettaglio: "15 tasti personalizzabili per scene, suoni e comandi", stato: "", foto: "assets/img/setup/stream-deck.jpg" },
           { nome: "Effetti voce e video", valore: "NVIDIA Broadcast", dettaglio: "", stato: "", foto: "" }
         ]
       },

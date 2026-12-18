@@ -415,7 +415,7 @@
   function tipoComponente(nome) {
     var n = (nome || "").toLowerCase();
     var mappa = [["processore","cpu"],["scheda video","gpu"],["scheda madre","mobo"],["ram","ram"],["archiviazione","ssd"],["sistema operativo","os"],
-      ["alimentatore","psu"],["monitor","monitor"],["mouse","mouse"],["cuffie","cuffie"],["microfono","mic"],["webcam","webcam"],["acquisizione","capture"],
+      ["alimentatore","psu"],["monitor","monitor"],["mouse","mouse"],["cuffie","cuffie"],["microfono","mic"],["webcam","webcam"],["acquisizione","capture"],["controller","capture"],
       ["soundbar","soundbar"],["speaker","speaker"],["case","case"],["raffreddamento","psu"]];
     for (var i = 0; i < mappa.length; i++) if (n.indexOf(mappa[i][0]) >= 0) return mappa[i][1];
     return "audio";
