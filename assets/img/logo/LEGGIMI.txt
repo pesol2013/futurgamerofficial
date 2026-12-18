@@ -1,0 +1,4 @@
+Metti qui il logo ufficiale (non verrà modificato: proporzioni e colori originali).
+  logo.png       -> logo grande della homepage (consigliato PNG trasparente, almeno 800 px)
+  logo-menu.png  -> versione piccola per il menu (alta circa 84 px)
+Se usi nomi o formati diversi (es. .svg), cambia i percorsi in assets/js/content.js -> logo.

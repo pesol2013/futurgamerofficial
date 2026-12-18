@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FuturGamerOfficial – STA PER RITORNARE!</title>
+<meta name="description" content="FuturGamerOfficial: live gaming su Twitch, clip su TikTok e community su Discord. Star Citizen e Arena Breakout. STA PER RITORNARE!">
+<meta name="theme-color" content="#05030a">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://pesol2013.github.io/futurgamerofficial/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FuturGamerOfficial">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="FuturGamerOfficial – STA PER RITORNARE!">
+<meta property="og:description" content="FuturGamerOfficial: live gaming su Twitch, clip su TikTok e community su Discord. Star Citizen e Arena Breakout. STA PER RITORNARE!">
+<meta property="og:url" content="https://pesol2013.github.io/futurgamerofficial/">
+<meta property="og:image" content="https://pesol2013.github.io/futurgamerofficial/assets/img/social/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FuturGamerOfficial – STA PER RITORNARE!">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FuturGamerOfficial – STA PER RITORNARE!">
+<meta name="twitter:description" content="FuturGamerOfficial: live gaming su Twitch, clip su TikTok e community su Discord. Star Citizen e Arena Breakout. STA PER RITORNARE!">
+<meta name="twitter:image" content="https://pesol2013.github.io/futurgamerofficial/assets/img/social/og-image.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/content.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/sfondo-gioco.js" defer></script>
+</head>
+<body data-pagina="index.html">
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+<div class="bg-fx" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="stelle" aria-hidden="true"></canvas>
+<header id="site-header" class="site-header">
+  <noscript><nav class="contenitore" aria-label="Menu principale"><a href="index.html">Home</a> · <a href="storia.html">La mia storia</a> · <a href="giochi.html">Giochi</a> · <a href="org.html">Org Star Citizen</a> · <a href="live.html">Live</a> · <a href="video.html">Video</a> · <a href="archivio.html">Archivio</a> · <a href="community.html">Community</a> · <a href="setup.html">My Gaming Setup</a> · <a href="progetti.html">Progetti</a></nav></noscript>
+</header>
+<main id="contenuto" tabindex="-1">
+<section class="hero" id="hero-home" aria-label="Presentazione FuturGamerOfficial">
+  <div class="contenitore"><h1 class="hero-nome">FuturGamerOfficial</h1><p class="motto">STA PER RITORNARE!</p></div>
+</section>
+
+<section class="sezione" id="video-ritorno" aria-labelledby="video-ritorno-titolo">
+  <div class="contenitore">
+    <div class="sezione-titolo rivela"><h2 id="video-ritorno-titolo">Il ritorno</h2></div>
+    <div class="player-box rivela" style="max-width:1000px;margin-inline:auto"><div class="embed-16-9" id="video-ritorno-box"></div></div>
+  </div>
+</section>
+
+<section class="sezione" id="presentazione">
+  <div class="contenitore griglia-2" style="align-items:center">
+    <div class="rivela" id="presentazione-testo"></div>
+    <div class="card rivela" style="text-align:center">
+      <p class="sopratitolo" style="color:var(--neon-chiaro);letter-spacing:.2em;text-transform:uppercase;font-weight:700;font-size:.8rem">Stato del canale</p>
+      <span class="stato-live" role="status" aria-live="polite"><span class="punto" aria-hidden="true"></span><span class="testo">Controllo se sono in diretta…</span></span>
+      <p style="color:var(--testo-2);margin-top:1rem">Guarda le dirette, rivedi le clip e unisciti alla community.</p>
+      <div class="gruppo-btn" style="justify-content:center"><a class="btn btn-primario" href="live.html">Vai alle Live</a><a class="btn btn-contorno" href="storia.html">La mia storia</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione" aria-labelledby="t-live">
+  <div class="contenitore">
+    <div class="sezione-titolo rivela"><h2 id="t-live">Prossime live</h2><p>Le prossime dirette in programma su Twitch.</p></div>
+    <div id="prossime-live" data-max="3"></div>
+  </div>
+</section>
+
+<section class="sezione" aria-labelledby="t-giochi">
+  <div class="contenitore">
+    <div class="sezione-titolo rivela"><h2 id="t-giochi">I miei giochi</h2></div>
+    <div class="griglia" id="lista-giochi"></div>
+    <p style="text-align:center;margin-top:1.6rem"><a class="btn btn-contorno" href="giochi.html">Tutti i giochi</a></p>
+  </div>
+</section>
+
+<section class="sezione" aria-labelledby="t-org">
+  <div class="contenitore griglia-2" style="align-items:start">
+    <div class="card rivela"><span class="icona" aria-hidden="true">🛡️</span><h2 id="t-org" style="font-size:1.6rem">Org Star Citizen: <span data-org-nome>Legio Stellaris</span></h2>
+      <p style="color:var(--testo-2)">La org che abbiamo creato su Star Citizen: entra a far parte dell'equipaggio.</p>
+      <div class="gruppo-btn"><a class="btn btn-contorno" href="org.html">Scopri la org →</a></div></div>
+    <div class="card rivela card-referral"><span class="icona" aria-hidden="true">🚀</span><h2 style="font-size:1.6rem">Nuovo su Star Citizen?</h2><div data-referral></div></div>
+  </div>
+</section>
+
+<section class="sezione" aria-labelledby="t-progetti">
+  <div class="contenitore">
+    <div class="sezione-titolo rivela"><h2 id="t-progetti">Progetti futuri</h2></div>
+    <div class="griglia" id="lista-progetti" data-max="3"></div>
+    <p style="text-align:center;margin-top:1.6rem"><a class="btn btn-contorno" href="progetti.html">Tutti i progetti</a></p>
+  </div>
+</section>
+
+<section class="sezione">
+  <div class="contenitore">
+    <div class="cta-banner rivela">
+      <h2>Unisciti alla community</h2>
+      <p>Segui il canale, attiva le notifiche ed entra nel Discord: il ritorno è più bello insieme.</p>
+      <div data-social-principali></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

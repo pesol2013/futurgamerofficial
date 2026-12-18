@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pesol2013.github.io/futurgamerofficial/sitemap.xml

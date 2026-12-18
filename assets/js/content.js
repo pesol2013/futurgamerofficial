@@ -1,0 +1,336 @@
+/* =====================================================================
+   FuturGamerOfficial — CONTENUTI DEL SITO
+   ---------------------------------------------------------------------
+   Questo è l'UNICO file da modificare per aggiornare testi, link,
+   giochi, live, video, annunci e specifiche del PC.
+
+   Regole semplici:
+   - Cambia solo il testo tra le virgolette "...".
+   - Non cancellare virgole, parentesi { } [ ] e due punti.
+   - Un testo vuoto ""  =  il sito mostra un riquadro "da completare".
+   - Le immagini vanno messe nella cartella  assets/img/...
+     e qui si scrive il percorso, es. "assets/img/giochi/star-citizen.jpg".
+   ===================================================================== */
+
+window.SITE = {
+
+  /* ---------------- DATI GENERALI ---------------- */
+  nome: "FuturGamerOfficial",
+  motto: "STA PER RITORNARE!",
+  descrizioneBreve:
+    "Il canale gaming di FuturGamerOfficial: live su Twitch, clip su TikTok e una community su Discord. Star Citizen, Arena Breakout e molto altro.",
+
+  /* ---------------- LOGO ----------------
+     Quando hai il logo, mettilo nella cartella assets/img/logo/
+     con questi nomi (PNG trasparente o SVG):
+       logo.png       -> logo grande della homepage
+       logo-menu.png  -> versione piccola per il menu
+     Il logo viene mostrato con le sue proporzioni e i suoi colori
+     originali, senza modifiche. Finché il file non c'è, il sito
+     mostra uno spazio riservato. */
+  logo: {
+    home: "assets/img/logo/logo.png",
+    menu: "assets/img/logo/logo-menu.png",
+    testoAlternativo: "Logo FuturGamerOfficial"
+  },
+
+  /* ---------------- SOCIAL UFFICIALI ---------------- */
+  social: {
+    twitch:  { nome: "Twitch",  url: "https://www.twitch.tv/futurgamerofficial/", azione: "Seguimi su Twitch" },
+    tiktok:  { nome: "TikTok",  url: "https://www.tiktok.com/@futurgamerofficial", azione: "Guarda su TikTok" },
+    discord: { nome: "Discord", url: "https://discord.gg/H85rakd9sg",              azione: "Entra nel Discord" },
+    /* YouTube: quando apri il canale, scrivi qui l'indirizzo (es. "https://www.youtube.com/@...") */
+    youtube: { nome: "YouTube", url: "", azione: "Iscriviti su YouTube" }
+  },
+
+  /* Nome del canale Twitch (serve per il player e l'indicatore LIVE) */
+  twitchCanale: "futurgamerofficial",
+
+  /* Gioco animato nello sfondo (astronave che caccia sfere e droni). Metti false per spegnerlo. */
+  giocoSfondo: true,
+
+  /* Indicatore LIVE automatico (servizio gratuito decapi.me, senza chiavi).
+     Metti false per spegnerlo. */
+  indicatoreLive: true,
+
+  /* ---------------- HOME ---------------- */
+  home: {
+    titoloPresentazione: "Il futuro del gaming sta per tornare in diretta",
+    presentazione:
+      "Dirette, esplorazione spaziale, battaglie e community. FuturGamerOfficial si sta preparando a riaccendere i riflettori: resta collegato per non perdere il ritorno.",
+    /* Frase sotto il motto. Lasciala vuota "" se non la vuoi. */
+    sottotitolo: "Live su Twitch · Clip su TikTok · Community su Discord",
+    /* Video del ritorno mostrato in homepage ("" per nasconderlo) */
+    videoRitorno: "assets/video/ritorno.mp4",
+    titoloVideo: "Il ritorno di FuturGamerOfficial e la nuova app"
+  },
+
+  /* ---------------- PROSSIME LIVE / CALENDARIO ----------------
+     Aggiungi una riga per ogni live. Formato data: "AAAA-MM-GG", ora "HH:MM".
+     Esempio:
+       { data: "2027-01-10", ora: "21:00", gioco: "Star Citizen", titolo: "Ritorno nello spazio", note: "" },
+     Le live passate spariscono da sole. */
+  prossimeLive: [
+  ],
+  /* Testo mostrato quando non ci sono live in programma */
+  testoNessunaLive: "Le date del ritorno saranno annunciate a breve. Segui il canale Twitch ed entra nel Discord per essere avvisato per primo!",
+
+  /* Giorni e orari abituali (facoltativo). Esempio: { giorno: "Venerdì", ora: "21:00 – 00:00", contenuto: "Star Citizen" } */
+  orariAbituali: [
+    { giorno: "Dal lunedì alla domenica", ora: "Mattina · Pomeriggio · Sera", contenuto: "Live ogni giorno su Twitch" }
+  ],
+
+  /* ---------------- LA MIA STORIA ----------------
+     Scrivi il tuo testo in "testo". Puoi andare a capo con \n\n
+     Finché il testo è vuoto, il sito mostra il segnaposto. */
+  storia: {
+    /* LA TUA STORIA. Si può scrivere con:  # Titolo grande   ## Titolo   **grassetto**
+       Lascia una riga vuota tra un paragrafo e l'altro. */
+    introduzione: `# Ciao bella gente! 👋 Benvenuti nel mio mondo!
+
+Mi presento: sono Salvatore, ma nel mondo del gaming mi conoscete come **FuturGamerOfficial**!
+
+Sono un appassionato di videogiochi e content creator. Ho iniziato questo percorso con tanta passione, voglia di divertirmi e soprattutto il desiderio di condividere le mie avventure videoludiche con tutti voi.
+
+Sul mio canale troverete gameplay, dirette, avventure, momenti divertenti e tante novità. Dai viaggi nello spazio di **Star Citizen** alle sfide di **Arena Breakout**, passando per Fortnite e tanti altri giochi: qui c'è spazio per ogni tipo di avventura!
+
+Non sono qui per essere il migliore, ma per migliorare giorno dopo giorno, imparare, divertirmi e costruire una community di persone che condividono la mia stessa passione.
+
+## Cresciamo insieme! ❤️
+
+Se sei arrivato fin qui, ti chiedo solo una cosa: dammi una possibilità!
+
+Seguimi, guarda i miei video, partecipa alle live e, se hai un consiglio per migliorare, sarò felice di ascoltarti. Anche un semplice commento, un like o una condivisione possono fare davvero la differenza.
+
+## Vuoi sostenermi?
+
+Se ti piace quello che faccio e desideri aiutarmi a portare avanti questo progetto, puoi anche supportarmi con una piccola donazione volontaria.
+
+Non è assolutamente obbligatorio: il tuo sostegno più grande resta esserci, seguirmi e far parte della community!
+
+**Grazie di cuore a tutti quelli che decideranno di accompagnarmi in questo viaggio.**
+
+Ci vediamo online, bella gente!
+
+**FuturGamerOfficial – STA PER RITORNARE!** 🚀🎮`,
+    /* Capitoli facoltativi: compaiono sul sito solo quando "testo" non è vuoto. */
+    capitoli: [
+      { titolo: "La passione per i videogiochi", icona: "🎮", testo: "",
+        segnaposto: "Come e quando è nata la tua passione? Il primo gioco, la prima console o il primo PC." },
+      { titolo: "Il mio percorso da gamer", icona: "🧭", testo: "",
+        segnaposto: "Le tappe principali: generi preferiti, competizioni, community, momenti importanti." },
+      { titolo: "La nascita di FuturGamerOfficial", icona: "🚀", testo: "",
+        segnaposto: "Quando e perché hai creato FuturGamerOfficial? Da dove viene il nome?" },
+      { titolo: "L'esperienza con le dirette", icona: "🎥", testo: "",
+        segnaposto: "Le prime live, cosa hai imparato, i ricordi più belli con chi ti segue." },
+      { titolo: "I giochi più importanti", icona: "🏆", testo: "",
+        segnaposto: "I giochi che hanno segnato il tuo percorso e perché." },
+      { titolo: "Il motivo del ritorno", icona: "🔥", testo: "",
+        segnaposto: "Perché FuturGamerOfficial \"sta per ritornare\"? Cosa è cambiato e cosa ti ha spinto a ripartire?" },
+      { titolo: "I progetti futuri", icona: "✨", testo: "",
+        segnaposto: "Cosa vuoi costruire nei prossimi mesi: contenuti, giochi, community." }
+    ]
+  },
+
+  /* ---------------- GIOCHI ----------------
+     immagine: percorso di un'immagine TUA o con licenza libera (lascia "" per lo sfondo grafico).
+     Non usare immagini ufficiali dei giochi senza permesso. */
+  giochi: [
+    {
+      nome: "Star Citizen",
+      genere: "Simulazione spaziale · MMO",
+      immagine: "",
+      colore: "#7b2ff7",
+      icona: "🚀",
+      descrizione: "",
+      segnaposto: "Cosa ti piace di Star Citizen, che ruolo giochi, da quanto ci giochi.",
+      link: [
+        { testo: "Inizia con il mio referral", url: "https://www.robertsspaceindustries.com/enlist?referral=STAR-BLX3-JSJT" },
+        { testo: "La nostra org", url: "org.html" }
+      ]
+    },
+    {
+      nome: "Arena Breakout",
+      genere: "Tactical shooter · Extraction",
+      immagine: "",
+      colore: "#b14cff",
+      icona: "🎯",
+      descrizione: "",
+      segnaposto: "Il tuo stile di gioco in Arena Breakout, mappe preferite, momenti epici.",
+      link: [
+        { testo: "Sito ufficiale", url: "https://www.arenabreakout.com/" }
+      ]
+    }
+    /* Per aggiungere un gioco copia un blocco { ... } qui sopra,
+       mettilo dopo una virgola e cambia i testi.
+       Esempio pronto (per ora spento):
+    ,{
+      nome: "Fortnite",
+      genere: "Battle royale",
+      immagine: "",
+      colore: "#d16bff",
+      icona: "⚡",
+      descrizione: "",
+      segnaposto: "Cosa giochi in Fortnite: modalità, sfide, eventi in live.",
+      link: [ { testo: "Sito ufficiale", url: "https://www.fortnite.com/" } ]
+    }
+    */
+  ],
+
+  /* ---------------- DONAZIONI ----------------
+     Link per le donazioni volontarie (es. Streamlabs, PayPal.me, Ko-fi).
+     Finché è vuoto, il pulsante "Sostienimi" non compare. */
+  donazioni: { url: "", testo: "Sostienimi con una donazione" },
+
+  /* ---------------- STAR CITIZEN: ORG E REFERRAL ---------------- */
+  starCitizen: {
+    referralCodice: "STAR-BLX3-JSJT",
+    referralLink: "https://www.robertsspaceindustries.com/enlist?referral=STAR-BLX3-JSJT",
+    referralTesto: "Vuoi iniziare a giocare a Star Citizen? Registrati con il mio codice referral: ricevi il bonus di benvenuto previsto da RSI per i nuovi giocatori e sostieni il canale.",
+    org: {
+      nome: "Legio Stellaris",
+      /* Quando il sito della org è pronto, scrivi qui il suo indirizzo (es. "https://...").
+         Finché è vuoto, il pulsante mostra "Link in arrivo". */
+      linkSito: "",
+      presentazione: "",
+      segnaposto: "Presenta la org: chi siete, cosa fate in gioco, che tipo di giocatori cercate e come si entra."
+    }
+  },
+
+  /* ---------------- LIVE ---------------- */
+  live: {
+    presentazione: "🌟 FuturGamer su Twitch: ogni giorno live epiche! 🌟🎮\n\nUnisciti al viaggio nel gaming più adrenalinico! Dal lunedì alla domenica, mattina, pomeriggio e sera, vivi gameplay mozzafiato e vibrazioni di community uniche.\n\nSegui il canale e diventa parte della leggenda!",
+    segnaposto: "Racconta come sono le tue dirette: che atmosfera trovi, cosa giochi, come partecipa la chat."
+  },
+
+  /* ---------------- VIDEO ----------------
+     tipo: "youtube" (id = la parte dopo v= nel link)
+           "tiktok"  (id = il numero alla fine del link del video)
+           "file"    (id = percorso di un video mp4 nella cartella del sito)
+     categoria: "trailer", "promo" oppure "clip".
+     Esempio: { tipo: "tiktok", id: "7300000000000000000", titolo: "Clip epica", categoria: "clip" } */
+  video: [
+    { tipo: "file", id: "assets/video/ritorno.mp4", titolo: "Il ritorno di FuturGamerOfficial e la nuova app", categoria: "trailer" }
+    /* Il trailer di Twitch, appena pronto, si aggiunge qui con una nuova riga. */
+  ],
+
+  /* ---------------- ARCHIVIO VIDEO (pagina "Archivio") ----------------
+     Tutti i video da rivedere, divisi tra Twitch e TikTok, con ricerca.
+     - Le ultime dirette registrate di Twitch compaiono DA SOLE (se presenti sul canale).
+     - Per aggiungere un video basta incollare il suo link:
+       { piattaforma: "tiktok", link: "https://www.tiktok.com/@futurgamerofficial/video/7300000000000000000",
+         titolo: "Titolo del video", gioco: "Star Citizen", data: "2027-01-10", descrizione: "" },
+       { piattaforma: "twitch", link: "https://www.twitch.tv/videos/1234567890",
+         titolo: "Titolo della live", gioco: "Arena Breakout", data: "2027-01-10", descrizione: "" },
+     gioco: serve per il filtro (Star Citizen, Arena Breakout, oppure un altro nome). */
+  archivioTwitchAutomatico: true,
+  archivio: [
+  ],
+
+  /* ---------------- COMMUNITY ---------------- */
+  community: {
+    presentazione: "",
+    segnaposto: "Presenta la tua community: chi siete, cosa fate insieme, le regole principali del Discord.",
+    invito: "Le live sono più belle insieme: entra nel Discord, attiva le notifiche su Twitch e partecipa in chat!"
+  },
+
+  /* ANNUNCI — il più recente in alto. Formato data "AAAA-MM-GG".
+     Esempio: { data: "2027-01-05", titolo: "Il ritorno è vicino", testo: "..." } */
+  annunci: [
+    { data: "", titolo: "FuturGamerOfficial sta per ritornare!", testo: "Il nuovo sito è online. Presto arriveranno date delle live, video e novità." }
+  ],
+
+  /* ---------------- MY GAMING SETUP ----------------
+     stato: "" = confermato, "da confermare" = mostrato con un'etichetta.
+     foto: percorso di una TUA foto in assets/img/setup/ ("" = spazio vuoto). */
+  setup: {
+    introduzione: "La postazione da cui nascono le live di FuturGamerOfficial.",
+    fotoPostazione: [
+      { foto: "", didascalia: "La postazione completa" },
+      { foto: "", didascalia: "Il PC" },
+      { foto: "", didascalia: "Periferiche e streaming" }
+    ],
+    categorie: [
+      {
+        titolo: "PC",
+        icona: "🖥️",
+        componenti: [
+          { nome: "Processore (CPU)", valore: "Intel Core i9-14900KF", dettaglio: "24 core / 32 thread", stato: "", foto: "" },
+          { nome: "Scheda video (GPU)", valore: "NVIDIA GeForce RTX 4090", dettaglio: "24 GB", stato: "", foto: "" },
+          { nome: "Scheda madre", valore: "ASUS ROG STRIX Z790-E GAMING WIFI", dettaglio: "", stato: "", foto: "" },
+          { nome: "Memoria RAM", valore: "32 GB DDR5", dettaglio: "7000 MHz (valore indicato in precedenza)", stato: "", foto: "" },
+          { nome: "Archiviazione", valore: "WD_BLACK SN850X", dettaglio: "SSD NVMe 2 TB", stato: "", foto: "" },
+          { nome: "Sistema operativo", valore: "Windows 11 Home", dettaglio: "", stato: "", foto: "" },
+          { nome: "Alimentatore", valore: "1600W Gold", dettaglio: "", stato: "da confermare", foto: "" },
+          { nome: "Case", valore: "", dettaglio: "", stato: "da confermare", foto: "" },
+          { nome: "Raffreddamento", valore: "", dettaglio: "", stato: "da confermare", foto: "" },
+          { nome: "Altre unità di archiviazione", valore: "", dettaglio: "", stato: "da confermare", foto: "" }
+        ]
+      },
+      {
+        titolo: "Monitor",
+        icona: "🖵",
+        componenti: [
+          { nome: "Monitor principale", valore: "SKG PMO G270-CQK", dettaglio: "27\" · 2560 × 1440", stato: "", foto: "" },
+          { nome: "Monitor secondario", valore: "ASUS VA24EQSB", dettaglio: "24\" · 1920 × 1080", stato: "", foto: "" }
+        ]
+      },
+      {
+        titolo: "Periferiche",
+        icona: "🖱️",
+        componenti: [
+          { nome: "Mouse", valore: "Razer Basilisk V3", dettaglio: "", stato: "", foto: "" },
+          { nome: "Cuffie", valore: "SteelSeries Arctis Nova Pro Wireless", dettaglio: "", stato: "", foto: "" }
+        ]
+      },
+      {
+        titolo: "Streaming",
+        icona: "🎙️",
+        componenti: [
+          { nome: "Microfono", valore: "Razer Seiren V3 Mini", dettaglio: "", stato: "", foto: "" },
+          { nome: "Webcam", valore: "Razer Kiyo", dettaglio: "", stato: "", foto: "" },
+          { nome: "Scheda di acquisizione", valore: "Elgato Game Capture Neo", dettaglio: "", stato: "", foto: "" },
+          { nome: "Effetti voce e video", valore: "NVIDIA Broadcast", dettaglio: "", stato: "", foto: "" }
+        ]
+      },
+      {
+        titolo: "Audio",
+        icona: "🔊",
+        componenti: [
+          { nome: "Mixer audio", valore: "SteelSeries Sonar", dettaglio: "", stato: "", foto: "" },
+          { nome: "Audio spaziale", valore: "THX Spatial Audio", dettaglio: "", stato: "", foto: "" },
+          { nome: "Software audio scheda madre", valore: "Sonic Studio", dettaglio: "", stato: "", foto: "" },
+          { nome: "Driver audio", valore: "Realtek USB Audio", dettaglio: "", stato: "", foto: "" },
+          { nome: "Soundbar", valore: "Sony HT-G700", dettaglio: "", stato: "", foto: "" },
+          { nome: "Speaker portatile", valore: "JBL Flip Essential", dettaglio: "", stato: "", foto: "" }
+        ]
+      }
+    ],
+    /* Configurazioni: scrivi i dettagli quando vuoi (programma di streaming, impostazioni, ecc.) */
+    configurazioni: [
+      { titolo: "Configurazione streaming", icona: "📡", testo: "",
+        segnaposto: "Programma usato per trasmettere, risoluzione, bitrate, scene, overlay…" },
+      { titolo: "Configurazione per Star Citizen", icona: "🛰️", testo: "",
+        segnaposto: "Impostazioni grafiche, periferiche di volo (HOTAS, pedaliere…), uso dei due monitor…" }
+    ]
+  },
+
+  /* ---------------- PROGETTI FUTURI ---------------- */
+  progetti: [
+    { titolo: "Legio Tactical", icona: "🛡️", stato: "Progetto esterno",
+      testo: "Un progetto separato dedicato alla org di Star Citizen Legio Stellaris. Questo sito ne parla soltanto: è un progetto indipendente.",
+      link: "" },
+    { titolo: "Community Star Citizen", icona: "🌌", stato: "In preparazione", testo: "", segnaposto: "Cosa vuoi creare per la community di Star Citizen?", link: "org.html" },
+    { titolo: "Nuovi contenuti", icona: "🎬", stato: "In arrivo", testo: "", segnaposto: "Nuovi format, rubriche, video, clip.", link: "" },
+    { titolo: "Nuovi giochi", icona: "🕹️", stato: "In valutazione", testo: "", segnaposto: "Quali giochi vorresti portare in live?", link: "" },
+    { titolo: "Progetti di streaming", icona: "📺", stato: "In arrivo", testo: "", segnaposto: "Eventi, collaborazioni, maratone, obiettivi del canale.", link: "" }
+  ],
+
+  /* ---------------- NOTE LEGALI ----------------
+     In Germania molti siti personali devono avere un "Impressum".
+     Scrivi qui i dati SOLO se e quando decidi di pubblicarli. */
+  noteLegali: {
+    impressum: "",
+    contatto: ""
+  }
+};

@@ -1,0 +1,1 @@
+Metti qui le tue foto (JPG o WebP, max ~1600 px di larghezza, sotto i 300 KB) e scrivi il percorso in assets/js/content.js.
