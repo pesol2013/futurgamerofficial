@@ -607,6 +607,32 @@
     document.addEventListener("visibilitychange", function () { if (!document.hidden && !ridotto) requestAnimationFrame(disegna); });
   }
 
+  /* ---------- contatore visitatori (gratuito, senza account: abacus.jasoncameron.dev) ----------
+     Conta ogni persona una sola volta (per browser); le volte dopo legge solo il totale. */
+  function contatoreVisite() {
+    const API = "https://abacus.jasoncameron.dev";
+    const CHIAVE = "futurgamer-it/visitatori";
+    const box = document.createElement("div");
+    box.className = "contatore-visite";
+    box.setAttribute("aria-live", "polite");
+    box.innerHTML = '<span class="cv-occhio" aria-hidden="true">👁</span><span class="cv-num">…</span><span class="cv-testo">visitatori</span>';
+    document.body.appendChild(box);
+    let giaContato = false;
+    try { giaContato = localStorage.getItem("fg-visitato") === "1"; } catch (e) {}
+    // in prova sul PC (localhost) legge soltanto, non conta
+    const online = location.hostname.endsWith("futurgamer.it");
+    const azione = (!giaContato && online) ? "hit" : "get";
+    fetch(API + "/" + azione + "/" + CHIAVE)
+      .then(r => r.json())
+      .then(d => {
+        if (typeof d.value !== "number") { box.querySelector(".cv-num").textContent = "0"; box.classList.add("pronto"); return; }
+        if (azione === "hit") { try { localStorage.setItem("fg-visitato", "1"); } catch (e) {} }
+        box.querySelector(".cv-num").textContent = d.value.toLocaleString("it-IT");
+        box.classList.add("pronto");
+      })
+      .catch(() => box.remove());
+  }
+
   /* ---------- avvio ---------- */
   header();
   footer();
@@ -629,4 +655,5 @@
   rivelaAlloScroll();
   stelle();
   controllaLive();
+  contatoreVisite();
 })();

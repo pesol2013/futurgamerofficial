@@ -557,3 +557,15 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
   0%, 100% { box-shadow: 0 0 8px color-mix(in srgb, var(--brand) 45%, transparent); }
   50% { box-shadow: 0 0 22px color-mix(in srgb, var(--brand) 90%, transparent), 0 0 44px color-mix(in srgb, var(--brand) 35%, transparent); }
 }
+
+/* ================= CONTATORE VISITATORI (in basso a destra) ================= */
+.contatore-visite {
+  position: fixed; right: 14px; bottom: 14px; z-index: 90; display: flex; align-items: center; gap: .45rem;
+  padding: .45rem .9rem; border-radius: 999px; background: rgba(12, 8, 21, .85); border: 1px solid var(--neon);
+  box-shadow: var(--glow); font-family: var(--font-titoli); color: var(--argento, #d9d4e6); font-size: .85rem;
+  pointer-events: none; opacity: 0; transform: translateY(8px); transition: opacity .5s, transform .5s;
+}
+.contatore-visite.pronto { opacity: 1; transform: none; }
+.contatore-visite .cv-num { color: #fff; font-weight: 700; font-size: 1rem; text-shadow: var(--glow); }
+.contatore-visite .cv-occhio { filter: drop-shadow(0 0 4px var(--neon)); }
+@media (max-width: 600px) { .contatore-visite { right: 10px; bottom: 10px; font-size: .75rem; padding: .35rem .7rem; } }
