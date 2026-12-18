@@ -256,7 +256,7 @@
 
   /* ---------- LIVE: player con consenso ---------- */
   function parentTwitch() {
-    var p = ["pesol2013.github.io"];
+    var p = ["futurgamer.it", "www.futurgamer.it", "pesol2013.github.io"];
     if (location.hostname && p.indexOf(location.hostname) < 0) p.push(location.hostname);
     return p.map(function (h) { return "parent=" + encodeURIComponent(h); }).join("&");
   }

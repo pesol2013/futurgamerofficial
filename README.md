@@ -1,7 +1,7 @@
 # FuturGamerOfficial — sito ufficiale
 
 Sito statico (HTML, CSS, JavaScript, nessuna dipendenza) del brand personale **FuturGamerOfficial**.
-Indirizzo previsto: https://pesol2013.github.io/futurgamerofficial/
+Indirizzo: https://futurgamer.it/
 
 Progetto indipendente: non contiene codice né dipendenze di altri progetti.
 
@@ -22,7 +22,7 @@ Dopo ogni modifica salvata su GitHub (ramo `main`) il sito si aggiorna da solo i
 ```
 node tools/serve.mjs
 ```
-poi apri http://localhost:8080/futurgamerofficial/
+poi apri http://localhost:8080/futurgamerofficial/ (solo anteprima locale)
 
 ## Struttura
 
