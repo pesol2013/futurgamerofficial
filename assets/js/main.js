@@ -426,11 +426,15 @@
     if (!SC) return;
     var o = SC.org || {};
     $$("[data-org-nome]").forEach(function (el) { el.textContent = o.nome || ""; });
-    var p = $("#org-presentazione"); if (p) p.innerHTML = testoOSegnaposto(o.presentazione, o.segnaposto);
+    var p = $("#org-presentazione");
+    if (p) p.innerHTML = o.presentazione && String(o.presentazione).trim() ? '<div class="storia-testo">' + testoFormattato(o.presentazione) + "</div>" : testoOSegnaposto("", o.segnaposto);
     $$("[data-org-link]").forEach(function (el) {
-      el.innerHTML = sicuro(o.linkSito)
-        ? '<a class="btn btn-primario" href="' + esc(o.linkSito) + '"' + attrLink(o.linkSito) + ">🛡️ <span>Entra nella org " + esc(o.nome) + "</span>" + (esterno(o.linkSito) ? '<span class="sr-only"> (nuova scheda)</span>' : "") + "</a>"
-        : '<span class="btn btn-contorno disattivato" aria-disabled="true">🛡️ <span>Sito per entrare nella org · link in arrivo</span></span>';
+      var h = "";
+      if (sicuro(o.discord)) h += '<a class="btn btn-social btn-discord" href="' + esc(o.discord) + '" target="_blank" rel="noopener noreferrer">' + ICONE.discord + "<span>Entra nella Legione</span>" + '<span class="sr-only"> (Discord, nuova scheda)</span></a>';
+      h += sicuro(o.linkSito)
+        ? '<a class="btn btn-primario" href="' + esc(o.linkSito) + '"' + attrLink(o.linkSito) + ">🛡️ <span>Sito della org " + esc(o.nome) + "</span>" + (esterno(o.linkSito) ? '<span class="sr-only"> (nuova scheda)</span>' : "") + "</a>"
+        : '<span class="btn btn-contorno disattivato" aria-disabled="true">🛡️ <span>Sito della org · link in arrivo</span></span>';
+      el.innerHTML = h;
     });
     $$("[data-referral]").forEach(function (el) {
       el.innerHTML = '<p>' + esc(SC.referralTesto) + "</p>" +

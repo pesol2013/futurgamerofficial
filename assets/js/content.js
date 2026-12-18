@@ -142,7 +142,7 @@ Ci vediamo online, bella gente!
       immagine: "",
       colore: "#7b2ff7",
       icona: "🚀",
-      descrizione: "",
+      descrizione: "Combattimenti, esplorazione, mining, missioni e operazioni di flotta. Nello spazio nessuno costruisce un impero da solo: servono coraggio, strategia, collaborazione e una squadra pronta a superare ogni sfida.",
       segnaposto: "Cosa ti piace di Star Citizen, che ruolo giochi, da quanto ci giochi.",
       link: [
         { testo: "Inizia con il mio referral", url: "https://www.robertsspaceindustries.com/enlist?referral=STAR-BLX3-JSJT" },
@@ -192,7 +192,24 @@ Ci vediamo online, bella gente!
       /* Quando il sito della org è pronto, scrivi qui il suo indirizzo (es. "https://...").
          Finché è vuoto, il pulsante mostra "Link in arrivo". */
       linkSito: "",
-      presentazione: "",
+      /* Link Discord per entrare nella Legione (questo invito non scade) */
+      discord: "https://discord.gg/H85rakd9sg",
+      /* Testo della org. Si può usare **grassetto** e lasciare una riga vuota tra i paragrafi. */
+      presentazione: `**OGNI LEGIONE HA UN INIZIO. LA NOSTRA STORIA COMINCIA QUI.**
+
+Nello spazio nessuno costruisce un impero da solo. Servono coraggio, strategia, collaborazione e una squadra pronta a superare ogni sfida.
+
+⚔️ La Legio Stellaris è pronta a scrivere il prossimo capitolo.
+
+🚀 Combattimenti, esplorazione, mining, missioni e operazioni di flotta.
+
+Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere qui.
+
+🔥 **NON CERCHIAMO SEMPLICI GIOCATORI. CERCHIAMO NUOVI LEGIONARI.**
+
+🤝 Il prossimo capitolo potrebbe essere scritto anche da te.
+
+«Nello spazio siamo milioni. Nella Legione siamo una cosa sola.» 🌌`,
       segnaposto: "Presenta la org: chi siete, cosa fate in gioco, che tipo di giocatori cercate e come si entra."
     }
   },
