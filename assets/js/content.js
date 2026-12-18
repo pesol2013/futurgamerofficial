@@ -333,7 +333,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
     configurazioni: [
       { titolo: "Configurazione streaming", icona: "📡", testo: "",
         segnaposto: "Programma usato per trasmettere, risoluzione, bitrate, scene, overlay…" },
-      { titolo: "Configurazione per Star Citizen", icona: "🛰️", testo: "",
+      { titolo: "Configurazione per Star Citizen", icona: "🛰️", testo: "Nello spazio volo con tastiera e mouse: Razer Basilisk V3.\n\nPer l'audio e le comunicazioni con la squadra: cuffie SteelSeries Arctis Nova Pro Wireless e microfono Razer Seiren V3 Mini.\n\nIn diretta: webcam Razer Kiyo, scheda di acquisizione Elgato Game Capture Neo ed effetti voce e video con NVIDIA Broadcast.",
         segnaposto: "Impostazioni grafiche, periferiche di volo (HOTAS, pedaliere…), uso dei due monitor…" }
     ]
   },
