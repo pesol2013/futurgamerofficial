@@ -545,7 +545,7 @@
     if (!L || !sicuro(L.download)) return;
     $$("[data-download-lt]").forEach(function (el) {
       el.innerHTML =
-        '<div class="download-lt card rivela">' +
+        '<div class="download-lt card rivela' + (el.getAttribute("data-download-lt") === "compatto" ? " compatto" : "") + '">' +
           '<span class="etichetta">' + esc(L.etichetta) + "</span>" +
           '<h2 id="t-download-lt">🛡️ Scarica Legio Tactical</h2>' +
           "<p>" + esc(L.testo) + "</p>" +

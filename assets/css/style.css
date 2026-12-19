@@ -620,3 +620,12 @@ font[style*="background-color"] { background: none !important; box-shadow: none 
 .hero-download { margin-top: 1.4rem; display: flex; flex-direction: column; align-items: center; gap: .5rem; }
 .hero-download-nota { margin: 0; font-size: .85rem; color: #ffe2b0; }
 .nome-contatto { color: #fff; background: rgba(192, 75, 255, .22); padding: 0 .35rem; border-radius: 6px; white-space: nowrap; }
+/* versione compatta sotto il referral (pagina Org) */
+.download-lt.compatto { text-align: left; padding: 1.2rem 1.3rem; border-width: 1px; }
+.download-lt.compatto h2 { font-size: 1.35rem; margin: .5rem 0 .4rem; }
+.download-lt.compatto > p { margin: 0 0 .9rem; font-size: .92rem; }
+.download-lt.compatto .btn-download-lt { font-size: .98rem; padding: .7rem 1.1rem; }
+.download-lt.compatto .avviso-consenso { margin-top: 1rem; padding: .8rem .9rem; gap: .6rem; }
+.download-lt.compatto .avviso-consenso p { font-size: .88rem; }
+.download-lt.compatto .avviso-consenso .btn { font-size: .85rem; padding: .55rem .9rem; }
+.download-lt.compatto .disclaimer-lt { margin-top: .8rem; font-size: .72rem; }
