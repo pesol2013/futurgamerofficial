@@ -49,7 +49,7 @@
   };
   ICONE.discordOrg = ICONE.discord;
 
-  function bottoneSocial(chiave, extraClasse) {
+  function bottoneSocial(chiave, extraClasse, testo) {
     var s = (S.social || {})[chiave];
     if (!s) return "";
     if (!s.url) {
@@ -57,7 +57,7 @@
         ICONE[chiave] + "<span>" + esc(s.nome) + " · in arrivo</span></span>";
     }
     return '<a class="btn btn-social btn-' + chiave + " " + (extraClasse || "") + '" href="' + esc(s.url) +
-      '" target="_blank" rel="noopener noreferrer">' + ICONE[chiave] + "<span>" + esc(s.azione || s.nome) +
+      '" target="_blank" rel="noopener noreferrer">' + ICONE[chiave] + "<span>" + esc(testo || s.azione || s.nome) +
       '</span><span class="sr-only"> (si apre in una nuova scheda)</span></a>';
   }
   function bottoniSocialPrincipali() {
@@ -171,13 +171,13 @@
           "<div><p class=\"brand-nome\" style=\"font-size:1.3rem;margin-bottom:.3rem\">Futur<b>Gamer</b>Official</p>" +
             '<p class="footer-motto">' + esc(S.motto) + "</p>" +
             '<p style="color:var(--testo-2);font-size:.95rem">' + esc(S.descrizioneBreve) + "</p>" +
-            '<div class="social-icone">' + ["twitch", "tiktok", "discord", "discordOrg", "youtube"].map(function (k) {
+            '<div class="social-icone">' + ["twitch", "tiktok", "discord", "discordOrg"].map(function (k) {
               var s = S.social[k];
               if (!s || !s.url) return "";
               return '<a class="btn-' + k + '" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(s.nome) + ' (nuova scheda)">' + ICONE[k] + "</a>";
             }).join("") + "</div></div>" +
           '<nav aria-label="Pagine"><h2>Pagine</h2><ul>' + MENU.map(function (m) { return '<li><a href="' + m[0] + '">' + m[1] + "</a></li>"; }).join("") + "</ul></nav>" +
-          '<div><h2>Seguimi</h2><ul>' + ["twitch", "tiktok", "discord", "discordOrg", "youtube"].map(function (k) {
+          '<div><h2>Seguimi</h2><ul>' + ["twitch", "tiktok", "discord", "discordOrg"].map(function (k) {
               var s = S.social[k];
               if (!s) return "";
               return s.url ? '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.nome) + "</a></li>" : '<li style="color:var(--argento-scuro)">' + esc(s.nome) + " · in arrivo</li>";
@@ -368,7 +368,7 @@
     }
     var inv = $("#community-invito"); if (inv && S.community) inv.textContent = S.community.invito;
     $$("[data-social-principali]").forEach(function (el) { el.innerHTML = bottoniSocialPrincipali(); });
-    $$("[data-social]").forEach(function (el) { el.innerHTML = bottoneSocial(el.getAttribute("data-social")); });
+    $$("[data-social]").forEach(function (el) { el.innerHTML = bottoneSocial(el.getAttribute("data-social"), "", el.getAttribute("data-testo")); });
     $$("[data-motto]").forEach(function (el) { el.textContent = S.motto; });
   }
 
@@ -409,7 +409,7 @@
         el.innerHTML = '<div class="griglia">' + ["trailer", "promo", "clip"].filter(function (c) { return cat === "tutti" || c === cat; }).map(function (c) {
           var nomi = { trailer: ["🎬", "Trailer del ritorno"], promo: ["📣", "Video promo"], clip: ["⚡", "Clip migliori delle live"] };
           return '<div class="card rivela visibile"><div class="slot-video"><div><span class="icona-grande" aria-hidden="true">' + nomi[c][0] + "</span>Spazio per " + nomi[c][1].toLowerCase() +
-            "</div></div><h3>" + nomi[c][1] + '</h3><p style="color:var(--testo-2)">In arrivo. Si aggiunge da <code>content.js</code> → <code>video</code> (YouTube, TikTok o file mp4).</p></div>';
+            "</div></div><h3>" + nomi[c][1] + '</h3><p style="color:var(--testo-2)">In arrivo. Si aggiunge da <code>content.js</code> → <code>video</code> (TikTok o file mp4).</p></div>';
         }).join("") + "</div>";
         return;
       }
