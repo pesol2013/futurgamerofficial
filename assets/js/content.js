@@ -348,11 +348,23 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
     { titolo: "Legio Tactical", icona: "🛡️", stato: "Progetto esterno",
       testo: "Un progetto separato dedicato alla org di Star Citizen Legio Stellaris. Questo sito ne parla soltanto: è un progetto indipendente.",
       link: "" },
-    { titolo: "Community Star Citizen", icona: "🌌", stato: "In preparazione", testo: "", segnaposto: "Cosa vuoi creare per la community di Star Citizen?", link: "org.html" },
+    { titolo: "Community Star Citizen", icona: "🌌", stato: "Attivo", testo: "Entra nell'universo di Star Citizen con FuturGamerOfficial: live su Twitch, missioni insieme, la community e Legio Tactical, l'app ideata e sviluppata da me.", link: "community-star-citizen.html" },
     { titolo: "Nuovi contenuti", icona: "🎬", stato: "In arrivo", testo: "", segnaposto: "Nuovi format, rubriche, video, clip.", link: "" },
     { titolo: "Nuovi giochi", icona: "🕹️", stato: "In valutazione", testo: "", segnaposto: "Quali giochi vorresti portare in live?", link: "" },
     { titolo: "Progetti di streaming", icona: "📺", stato: "In arrivo", testo: "", segnaposto: "Eventi, collaborazioni, maratone, obiettivi del canale.", link: "" }
   ],
+
+  /* ---------------- COMMUNITY STAR CITIZEN (pagina community-star-citizen.html) ---------------- */
+  communityStarCitizen: {
+    testo: "# 🚀 BENVENUTO NELL'UNIVERSO DI FUTURGAMEROFFICIAL!\n\n**Non limitarti a giocare. Vivi l'avventura insieme a noi!**\n\nSe ami i videogiochi, la fantascienza, le grandi battaglie spaziali e le community dove ogni giocatore può fare la differenza, sei nel posto giusto!\n\nSono **FuturGamerOfficial**, conosciuto anche come **Pesol2013**, e ti do il benvenuto nel mio mondo.\n\nIl nostro universo principale è **STAR CITIZEN**: un'avventura spaziale in continua evoluzione, dove esplorazione, combattimenti, commercio, missioni e collaborazione trasformano ogni sessione in una nuova storia.\n\nMa non voglio che tu sia soltanto uno spettatore: voglio averti con noi!\n\n## 🌌 ENTRA NELL'UNIVERSO DI STAR CITIZEN\n\nUnisciti alla community, conosci altri piloti, partecipa alle missioni e vivi insieme a noi le avventure nello spazio.\n\nChe tu sia un veterano o un nuovo comandante, troverai sempre un posto per iniziare la tua avventura.\n\n## 🎮 SEGUI LE MIE LIVE!\n\nVieni a trovarmi su Twitch e partecipa alle dirette!\n\nPotrai seguire le nostre avventure su Star Citizen, scoprire nuovi aggiornamenti, assistere alle missioni e conoscere la community.\n\nNon essere soltanto uno spettatore: entra in chat, fatti conoscere e diventa parte del nostro equipaggio!\n\n## ⚙️ SCOPRI LEGIO TACTICAL\n\nNon è soltanto un'app: è uno strumento pensato per portare l'organizzazione di Star Citizen a un livello superiore.\n\n**Legio Tactical**, ideata e sviluppata da me, FuturGamerOfficial (Pesol2013), mette a disposizione:\n\n🇮🇹 Traduzione italiana di Star Citizen.\n🚀 Hangar personale e gestione delle navi.\n🗺️ Organizzazione delle missioni e degli equipaggi.\n🖥️ Overlay utilizzabile durante il gioco.\n📐 Blueprint integrati nelle missioni.\n🔥 Fenice, assistente AI interno.\n📡 Radio, chat e comunicazioni della community.\n🎁 Eventi, carte collezionabili e ricompense.\n\nDisponibile per **Windows** e **Android**.\n\nScarica Legio Tactical e preparati alla prossima missione!\n\n## 🤝 NON RESTARE FUORI!\n\nUna community cresce grazie alle persone che ne fanno parte.\n\nIscriviti, partecipa, condividi le tue idee e aiutaci a costruire qualcosa di speciale.\n\nSeguici, entra nelle nostre community e diventa protagonista delle prossime avventure!",
+    canali: [
+      { nome: "Twitch", url: "https://www.twitch.tv/futurgamerofficial/", social: "twitch" },
+      { nome: "TikTok", url: "https://www.tiktok.com/@futurgamerofficial", social: "tiktok" },
+      { nome: "Discord", url: "https://discord.gg/H85rakd9sg", social: "discordOrg" },
+      { nome: "Scarica Legio Tactical", url: "https://github.com/pesol2013/legio-tactical-releases", social: "" }
+    ],
+    chiusura: "## 🔥 FUTURGAMEROFFICIAL — STA PER RITORNARE!\n\nIl gioco è solo l'inizio. La community è ciò che rende ogni avventura indimenticabile.\n\n**Ci vediamo nello spazio, piloti! 🚀**"
+  },
 
   /* ---------------- NOTE LEGALI ----------------
      In Germania molti siti personali devono avere un "Impressum".

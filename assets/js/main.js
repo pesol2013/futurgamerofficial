@@ -468,6 +468,22 @@
     }).join("");
   }
 
+  /* ---------- COMMUNITY STAR CITIZEN ---------- */
+  function renderCommunitySC() {
+    var el = $("#community-sc-testo");
+    var C = S.communityStarCitizen;
+    if (!el || !C) return;
+    el.innerHTML = testoFormattato(C.testo || "");
+    var k = $("#community-sc-canali");
+    if (k) k.innerHTML = '<h2 class="storia-h2">I NOSTRI CANALI</h2><div class="gruppo-btn">' + (C.canali || []).filter(function (x) { return sicuro(x.url); }).map(function (x) {
+      var classe = x.social ? "btn btn-social btn-" + x.social : "btn btn-primario";
+      var icona = x.social && ICONE[x.social === "discordOrg" ? "discord" : x.social] ? ICONE[x.social === "discordOrg" ? "discord" : x.social] : "⬇️ ";
+      return '<a class="' + classe + '" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + icona + "<span>" + esc(x.nome) + '</span><span class="sr-only"> (nuova scheda)</span></a>';
+    }).join("") + "</div>";
+    var f = $("#community-sc-fine");
+    if (f) f.innerHTML = testoFormattato(C.chiusura || "");
+  }
+
   /* ---------- ORG STAR CITIZEN ---------- */
   function renderOrg() {
     var SC = S.starCitizen;
@@ -681,6 +697,7 @@
   renderSetup();
   renderProgetti();
   renderOrg();
+  renderCommunitySC();
   renderArchivio();
   renderLegali();
   renderPlayer();
