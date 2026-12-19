@@ -218,6 +218,7 @@
         '<p class="motto">' + esc(S.motto) + "</p>" +
         (H.sottotitolo ? '<p class="hero-sottotitolo">' + esc(H.sottotitolo) + "</p>" : "") +
         bottoniSocialPrincipali() +
+        (S.legioTactical && sicuro(S.legioTactical.download) ? '<div class="hero-download"><a class="btn btn-primario btn-download-lt" href="#scarica-legio-tactical">⬇️ <span>Scarica Legio Tactical · PC e Android</span></a><p class="hero-download-nota">🔒 Per usarla serve il consenso dal Discord della org</p></div>' : "") +
       "</div>" +
       '<a class="scorri" href="#presentazione">Scopri</a>';
 
@@ -538,6 +539,25 @@
     if (f) f.innerHTML = testoFormattato(C.chiusura || "");
   }
 
+  /* ---------- DOWNLOAD LEGIO TACTICAL ---------- */
+  function renderDownloadLT() {
+    var L = S.legioTactical;
+    if (!L || !sicuro(L.download)) return;
+    $$("[data-download-lt]").forEach(function (el) {
+      el.innerHTML =
+        '<div class="download-lt card rivela">' +
+          '<span class="etichetta">' + esc(L.etichetta) + "</span>" +
+          '<h2 id="t-download-lt">🛡️ Scarica Legio Tactical</h2>' +
+          "<p>" + esc(L.testo) + "</p>" +
+          '<a class="btn btn-primario btn-download-lt" href="' + esc(L.download) + '" target="_blank" rel="noopener noreferrer">⬇️ <span>Scarica Legio Tactical (PC e Android)</span><span class="sr-only"> (GitHub, nuova scheda)</span></a>' +
+          '<div class="avviso-consenso" role="note"><span class="avviso-icona" aria-hidden="true">🔒</span><div><p><strong>' + esc(L.avviso) + (L.contatti && L.contatti.length ? " " + L.contatti.map(function (n, i) { return (i === 0 ? "" : i === L.contatti.length - 1 ? " o " : ", ") + '<span class="nome-contatto" translate="no">' + esc(n) + "</span>"; }).join("") : "") + ".</strong></p>" +
+            (sicuro(L.discord) ? '<a class="btn btn-social btn-discordOrg" href="' + esc(L.discord) + '" target="_blank" rel="noopener noreferrer">' + ICONE.discord + '<span>Entra nel Discord della org e chiedi l\'accesso</span><span class="sr-only"> (nuova scheda)</span></a>' : "") +
+          "</div></div>" +
+          '<p class="disclaimer-lt">' + esc(L.disclaimer) + "</p>" +
+        "</div>";
+    });
+  }
+
   /* ---------- ORG STAR CITIZEN ---------- */
   function renderOrg() {
     var SC = S.starCitizen;
@@ -751,6 +771,7 @@
   renderSetup();
   renderProgetti();
   renderOrg();
+  renderDownloadLT();
   renderCommunitySC();
   renderArchivio();
   renderLegali();

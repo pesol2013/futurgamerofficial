@@ -343,11 +343,22 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
     ]
   },
 
+  /* ---------------- DOWNLOAD LEGIO TACTICAL (box in home: futurgamer.it/#scarica-legio-tactical) ---------------- */
+  legioTactical: {
+    download: "https://github.com/pesol2013/legio-tactical-releases/releases/latest",
+    etichetta: "Alpha · PC Windows e Android",
+    testo: "L'app per Star Citizen ideata e sviluppata da FuturGamerOfficial: traduzione italiana, hangar, missioni, overlay, Fenice e molto altro.",
+    avviso: "Per usare Legio Tactical serve l'approvazione: entra nel Discord della org Legio Stellaris e chiedi l'accesso a",
+    contatti: ["pesol2013 (FuturGamerOfficial)", "MalcomTTV", "topogigio"],
+    discord: "https://discord.gg/H85rakd9sg",
+    disclaimer: "App fan non ufficiale, non affiliata a Cloud Imperium Games o Roberts Space Industries. Star Citizen® è un marchio di Cloud Imperium Games."
+  },
+
   /* ---------------- PROGETTI FUTURI ---------------- */
   progetti: [
-    { titolo: "Legio Tactical", icona: "🛡️", stato: "Progetto esterno",
-      testo: "Un progetto separato dedicato alla org di Star Citizen Legio Stellaris. Questo sito ne parla soltanto: è un progetto indipendente.",
-      link: "" },
+    { titolo: "Legio Tactical", icona: "🛡️", stato: "Alpha · PC e Android",
+      testo: "L'app per Star Citizen ideata e sviluppata da me per la org Legio Stellaris. Per usarla serve il consenso: chiedilo nel Discord della org.",
+      link: "index.html#scarica-legio-tactical" },
     { titolo: "Community Star Citizen", icona: "🌌", stato: "Attivo", testo: "Entra nell'universo di Star Citizen con FuturGamerOfficial: live su Twitch, missioni insieme, la community e Legio Tactical, l'app ideata e sviluppata da me.", link: "community-star-citizen.html" },
     { titolo: "Nuovi contenuti", icona: "🎬", stato: "In arrivo", testo: "", segnaposto: "Nuovi format, rubriche, video, clip.", link: "" },
     { titolo: "Nuovi giochi", icona: "🕹️", stato: "In valutazione", testo: "", segnaposto: "Quali giochi vorresti portare in live?", link: "" },
@@ -361,7 +372,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
       { nome: "Twitch", url: "https://www.twitch.tv/futurgamerofficial/", social: "twitch" },
       { nome: "TikTok", url: "https://www.tiktok.com/@futurgamerofficial", social: "tiktok" },
       { nome: "Discord", url: "https://discord.gg/H85rakd9sg", social: "discordOrg" },
-      { nome: "Scarica Legio Tactical", url: "https://github.com/pesol2013/legio-tactical-releases", social: "" }
+      { nome: "Scarica Legio Tactical", url: "https://github.com/pesol2013/legio-tactical-releases/releases/latest", social: "" }
     ],
     chiusura: "## 🔥 FUTURGAMEROFFICIAL — STA PER RITORNARE!\n\nIl gioco è solo l'inizio. La community è ciò che rende ogni avventura indimenticabile.\n\n**Ci vediamo nello spazio, piloti! 🚀**"
   },

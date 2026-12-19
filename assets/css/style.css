@@ -603,3 +603,20 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
 iframe.skiptranslate, body > .skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
 body { top: 0 !important; }
 font[style*="background-color"] { background: none !important; box-shadow: none !important; }
+
+/* ================= BOX DOWNLOAD LEGIO TACTICAL ================= */
+#scarica-legio-tactical { scroll-margin-top: calc(var(--header-h) + 12px); }
+.download-lt { text-align: center; padding: clamp(1.4rem, 4vw, 2.4rem); border: 2px solid var(--neon); box-shadow: var(--glow); }
+.download-lt h2 { margin: .7rem 0 .5rem; font-size: clamp(1.6rem, 4vw, 2.3rem); }
+.download-lt > p { color: var(--testo-2); max-width: 640px; margin: 0 auto 1.3rem; }
+.btn-download-lt { font-size: 1.12rem; padding: .95rem 1.7rem; animation: pulsa-brand 2.4s ease-in-out infinite; --brand: #c04bff; }
+.avviso-consenso {
+  display: flex; gap: .9rem; align-items: flex-start; text-align: left; margin: 1.5rem auto 0; max-width: 680px;
+  padding: 1rem 1.2rem; border-radius: 14px; border: 1px solid #ffb547; background: rgba(255, 181, 71, .09);
+}
+.avviso-consenso .avviso-icona { font-size: 1.6rem; line-height: 1; }
+.avviso-consenso p { margin: 0 0 .8rem; color: #ffe2b0; }
+.disclaimer-lt { margin: 1.2rem auto 0; max-width: 680px; font-size: .78rem; color: var(--argento-scuro); }
+.hero-download { margin-top: 1.4rem; display: flex; flex-direction: column; align-items: center; gap: .5rem; }
+.hero-download-nota { margin: 0; font-size: .85rem; color: #ffe2b0; }
+.nome-contatto { color: #fff; background: rgba(192, 75, 255, .22); padding: 0 .35rem; border-radius: 6px; white-space: nowrap; }
