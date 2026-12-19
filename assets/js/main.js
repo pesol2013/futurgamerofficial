@@ -311,6 +311,15 @@
     Object.keys(mappa).forEach(function (sel) {
       var el = $(sel); if (el) el.innerHTML = testoOSegnaposto(mappa[sel][0], mappa[sel][1]);
     });
+    var cp = $("#community-presentazione");
+    if (cp && S.community && S.community.presentazione && String(S.community.presentazione).trim()) {
+      var can = ((S.communityStarCitizen || {}).canali || []).filter(function (x) { return sicuro(x.url); });
+      cp.innerHTML = '<div class="card storia-testo">' + testoFormattato(S.community.presentazione) + "</div>" +
+        (can.length ? '<div class="card storia-testo" style="margin-top:1.4rem"><h2 class="storia-h2">🌐 DOVE TROVARMI</h2><div class="gruppo-btn">' + can.map(function (x) {
+          var ic = x.social ? ICONE[x.social === "discordOrg" ? "discord" : x.social] || "" : "⬇️ ";
+          return '<a class="' + (x.social ? "btn btn-social btn-" + x.social : "btn btn-primario") + '" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + ic + "<span>" + esc(x.nome) + '</span><span class="sr-only"> (nuova scheda)</span></a>';
+        }).join("") + "</div></div>" : "");
+    }
     var inv = $("#community-invito"); if (inv && S.community) inv.textContent = S.community.invito;
     $$("[data-social-principali]").forEach(function (el) { el.innerHTML = bottoniSocialPrincipali(); });
     $$("[data-social]").forEach(function (el) { el.innerHTML = bottoneSocial(el.getAttribute("data-social")); });
