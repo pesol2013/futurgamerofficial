@@ -86,6 +86,50 @@
       '<span class="brand-logo-segnaposto" aria-hidden="true">FG</span>';
   }
 
+  /* ---------- LINGUE (traduzione automatica Google, caricata solo se scegli un'altra lingua) ---------- */
+  var LINGUE = [
+    ["it", "Italiano", '<rect width="3" height="2" fill="#fff"/><rect width="1" height="2" fill="#009246"/><rect x="2" width="1" height="2" fill="#ce2b37"/>'],
+    ["en", "English", '<rect width="3" height="2" fill="#012169"/><path d="M0 0L3 2M3 0L0 2" stroke="#fff" stroke-width=".4"/><path d="M0 0L3 2M3 0L0 2" stroke="#c8102e" stroke-width=".16"/><path d="M1.5 0V2M0 1H3" stroke="#fff" stroke-width=".6"/><path d="M1.5 0V2M0 1H3" stroke="#c8102e" stroke-width=".34"/>'],
+    ["de", "Deutsch", '<rect width="3" height="2" fill="#ffce00"/><rect width="3" height="1.333" fill="#dd0000"/><rect width="3" height=".667" fill="#000"/>'],
+    ["es", "Español", '<rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/>'],
+    ["fr", "Français", '<rect width="3" height="2" fill="#ce1126"/><rect width="2" height="2" fill="#fff"/><rect width="1" height="2" fill="#002395"/>'],
+    ["pt", "Português", '<rect width="3" height="2" fill="#da291c"/><rect width="1.2" height="2" fill="#046a38"/><circle cx="1.2" cy="1" r=".4" fill="#ffe900"/>']
+  ];
+  function linguaAttuale() {
+    var c = document.cookie.match(/(?:^|;\s*)googtrans=\/it\/([a-z-]+)/i);
+    return c && c[1] !== "it" ? c[1] : "it";
+  }
+  function scriviCookieLingua(val) {
+    var scade = val ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+    var v = "googtrans=" + (val || "") + "; path=/" + scade;
+    document.cookie = v;
+    var h = location.hostname.replace(/^www\./, "");
+    if (h.indexOf(".") > 0) document.cookie = v + "; domain=." + h;
+  }
+  function scegliLingua(l) {
+    if (l === linguaAttuale()) return;
+    scriviCookieLingua(l === "it" ? "" : "/it/" + l);
+    location.reload();
+  }
+  function caricaTraduttore() {
+    if (linguaAttuale() === "it" || window.__traduttore) return;
+    window.__traduttore = true;
+    var d = document.createElement("div"); d.id = "google_translate_element"; d.hidden = true; document.body.appendChild(d);
+    window.googleTranslateElementInit = function () {
+      new google.translate.TranslateElement({ pageLanguage: "it", autoDisplay: false }, "google_translate_element");
+    };
+    var s = document.createElement("script");
+    s.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    s.async = true; document.body.appendChild(s);
+  }
+  function bandierine() {
+    var att = linguaAttuale();
+    return '<div class="lingue" translate="no" role="group" aria-label="Lingua del sito">' + LINGUE.map(function (x) {
+      return '<button type="button" class="lingua' + (x[0] === att ? " attiva" : "") + '" data-lingua="' + x[0] + '" title="' + x[1] + '" aria-label="' + x[1] + '"' + (x[0] === att ? ' aria-pressed="true"' : ' aria-pressed="false"') + ">" +
+        '<svg viewBox="0 0 3 2" aria-hidden="true">' + x[2] + "</svg></button>";
+    }).join("") + "</div>";
+  }
+
   function header() {
     var el = $("#site-header");
     if (!el) return;
@@ -93,8 +137,9 @@
     el.innerHTML =
       '<div class="contenitore header-inner">' +
         '<a class="brand" href="index.html" aria-label="' + esc(S.nome) + ' – Home">' + logoMenu() +
-          '<span class="brand-nome">Futur<b>Gamer</b>Official</span></a>' +
+          '<span class="brand-nome" translate="no">Futur<b>Gamer</b>Official</span></a>' +
         '<a class="live-badge" href="live.html">LIVE</a>' +
+        bandierine() +
         '<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principale"><span class="barre" aria-hidden="true"></span><span class="sr-only">Apri il menu</span></button>' +
         '<nav class="nav-principale" id="nav-principale" aria-label="Menu principale"><ul>' +
           MENU.map(function (m) {
@@ -103,6 +148,8 @@
         "</ul></nav>" +
       "</div>";
 
+    $$(".lingua", el).forEach(function (b) { b.addEventListener("click", function () { scegliLingua(b.getAttribute("data-lingua")); }); });
+    caricaTraduttore();
     var btn = $(".menu-toggle", el), nav = $("#nav-principale", el);
     btn.addEventListener("click", function () {
       var aperto = btn.getAttribute("aria-expanded") === "true";
