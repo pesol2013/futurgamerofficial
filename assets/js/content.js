@@ -343,7 +343,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
     ]
   },
 
-  /* ---------------- DOWNLOAD LEGIO TACTICAL (box in home: futurgamer.it/#scarica-legio-tactical) ---------------- */
+  /* ---------------- DOWNLOAD LEGIO TACTICAL (box nella pagina Org: futurgamer.it/org.html#scarica-legio-tactical) ---------------- */
   legioTactical: {
     download: "https://github.com/pesol2013/legio-tactical-releases/releases/latest",
     etichetta: "Alpha · PC Windows e Android",
@@ -358,7 +358,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
   progetti: [
     { titolo: "Legio Tactical", icona: "🛡️", stato: "Alpha · PC e Android",
       testo: "L'app per Star Citizen ideata e sviluppata da me per la org Legio Stellaris. Per usarla serve il consenso: chiedilo nel Discord della org.",
-      link: "index.html#scarica-legio-tactical" },
+      link: "org.html#scarica-legio-tactical" },
     { titolo: "Community Star Citizen", icona: "🌌", stato: "Attivo", testo: "Entra nell'universo di Star Citizen con FuturGamerOfficial: live su Twitch, missioni insieme, la community e Legio Tactical, l'app ideata e sviluppata da me.", link: "community-star-citizen.html" },
     { titolo: "Nuovi contenuti", icona: "🎬", stato: "In arrivo", testo: "", segnaposto: "Nuovi format, rubriche, video, clip.", link: "" },
     { titolo: "Nuovi giochi", icona: "🕹️", stato: "In valutazione", testo: "", segnaposto: "Quali giochi vorresti portare in live?", link: "" },

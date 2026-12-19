@@ -218,7 +218,7 @@
         '<p class="motto">' + esc(S.motto) + "</p>" +
         (H.sottotitolo ? '<p class="hero-sottotitolo">' + esc(H.sottotitolo) + "</p>" : "") +
         bottoniSocialPrincipali() +
-        (S.legioTactical && sicuro(S.legioTactical.download) ? '<div class="hero-download"><a class="btn btn-primario btn-download-lt" href="#scarica-legio-tactical">⬇️ <span>Scarica Legio Tactical · PC e Android</span></a><p class="hero-download-nota">🔒 Per usarla serve il consenso dal Discord della org</p></div>' : "") +
+        (S.legioTactical && sicuro(S.legioTactical.download) ? '<div class="hero-download"><a class="btn btn-primario btn-download-lt" href="org.html#scarica-legio-tactical">⬇️ <span>Scarica Legio Tactical · PC e Android</span></a><p class="hero-download-nota">🔒 Per usarla serve il consenso dal Discord della org</p></div>' : "") +
       "</div>" +
       '<a class="scorri" href="#presentazione">Scopri</a>';
 
