@@ -581,3 +581,6 @@ figcaption { text-align: center; color: var(--argento); font-size: .9rem; margin
 .componente:hover .disegno-comp svg { transform: scale(1.06); }
 .componente .crediti-foto { font-size: .68rem; color: var(--testo-2); opacity: .7; text-decoration: none; margin-top: .3rem; }
 .componente .crediti-foto:hover { opacity: 1; text-decoration: underline; }
+
+/* crediti immagine nelle copertine dei giochi */
+.gioco-copertina .crediti-copertina { position: absolute; right: 8px; bottom: 6px; z-index: 3; font-size: .66rem; color: rgba(255,255,255,.7); background: rgba(5,3,10,.55); padding: .1rem .4rem; border-radius: 6px; }

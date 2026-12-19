@@ -234,7 +234,7 @@
   function cardGioco(g) {
     var img = sicuro(g.immagine);
     return '<article class="card gioco rivela" style="--c:' + esc(g.colore || "#7b2ff7") + '">' +
-      '<div class="gioco-copertina">' + (img ? '<img src="' + esc(img) + '" alt="' + esc(g.nome) + '" loading="lazy" decoding="async">' : '<span class="grande-icona" aria-hidden="true">' + esc(g.icona || "🎮") + "</span>") + "</div>" +
+      '<div class="gioco-copertina">' + (img ? '<img src="' + esc(img) + '" alt="' + esc(g.nome) + '" loading="lazy" decoding="async"' + (g.posizione ? ' style="object-position:' + esc(g.posizione) + '"' : "") + (g.crediti ? ' title="' + esc(g.crediti) + '"' : "") + ">" + (g.crediti ? '<span class="crediti-copertina">' + esc(g.crediti) + "</span>" : "") : '<span class="grande-icona" aria-hidden="true">' + esc(g.icona || "🎮") + "</span>") + "</div>" +
       '<div class="gioco-corpo"><span class="gioco-genere">' + esc(g.genere) + "</span><h3>" + esc(g.nome) + "</h3>" +
         testoOSegnaposto(g.descrizione, g.segnaposto) +
         ((g.link || []).length ? '<div class="gruppo-btn">' + g.link.map(function (l) {

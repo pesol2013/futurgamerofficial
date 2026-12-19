@@ -145,7 +145,7 @@ Ci vediamo online, bella gente!
     {
       nome: "Star Citizen",
       genere: "Simulazione spaziale · MMO",
-      immagine: "",
+      immagine: "assets/img/giochi/star-citizen.jpg", posizione: "35% center", crediti: "Immagine © Cloud Imperium Games",
       colore: "#7b2ff7",
       icona: "🚀",
       descrizione: "Combattimenti, esplorazione, mining, missioni e operazioni di flotta. Nello spazio nessuno costruisce un impero da solo: servono coraggio, strategia, collaborazione e una squadra pronta a superare ogni sfida.",
@@ -158,7 +158,7 @@ Ci vediamo online, bella gente!
     {
       nome: "Arena Breakout",
       genere: "Tactical shooter · Extraction",
-      immagine: "",
+      immagine: "assets/img/giochi/arena-breakout.jpg", posizione: "center 28%", crediti: "Immagine © MoreFun Studios",
       colore: "#b14cff",
       icona: "🎯",
       descrizione: "",
