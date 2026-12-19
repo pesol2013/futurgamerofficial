@@ -186,7 +186,7 @@ Ci vediamo online, bella gente!
   /* ---------------- DONAZIONI ----------------
      Link per le donazioni volontarie (es. Streamlabs, PayPal.me, Ko-fi).
      Finché è vuoto, il pulsante "Sostienimi" non compare. */
-  donazioni: { url: "", testo: "Sostienimi con una donazione" },
+  donazioni: { url: "https://streamelements.com/futurgamerofficial/tip", testo: "Sostienimi con una donazione" },
 
   /* ---------------- STAR CITIZEN: ORG E REFERRAL ---------------- */
   starCitizen: {
