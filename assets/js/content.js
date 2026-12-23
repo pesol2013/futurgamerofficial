@@ -69,7 +69,8 @@ window.SITE = {
     copertinaRitorno: "assets/video/legio-tactical.jpg",
     titoloVideo: "Legio Tactical, la nuova app",
     /* Secondo video in homepage, sotto il primo ("" per nasconderlo) */
-    videoSecondo: "assets/video/ritorno-twitch.mp4",
+    videoSecondo: "assets/video/futurgamer-ritorno.mp4",
+    copertinaSecondo: "assets/video/futurgamer-ritorno.jpg",
     titoloVideoSecondo: "Il mio ritorno su Twitch"
   },
 
@@ -225,7 +226,8 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
   /* ---------------- LIVE ---------------- */
   live: {
     /* Trailer mostrato in cima alla pagina Live ("" per nasconderlo) */
-    trailer: "assets/video/ritorno-twitch.mp4",
+    trailer: "assets/video/futurgamer-ritorno.mp4",
+    copertinaTrailer: "assets/video/futurgamer-ritorno.jpg",
     titoloTrailer: "Il mio ritorno su Twitch",
     presentazione: "🌟 FuturGamer su Twitch: ogni giorno live epiche! 🌟🎮\n\nUnisciti al viaggio nel gaming più adrenalinico! Dal lunedì alla domenica, mattina, pomeriggio e sera, vivi gameplay mozzafiato e vibrazioni di community uniche.\n\nSegui il canale e diventa parte della leggenda!",
     segnaposto: "Racconta come sono le tue dirette: che atmosfera trovi, cosa giochi, come partecipa la chat."
@@ -238,7 +240,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
      categoria: "trailer", "promo" oppure "clip".
      Esempio: { tipo: "tiktok", id: "7300000000000000000", titolo: "Clip epica", categoria: "clip" } */
   video: [
-    { tipo: "file", id: "assets/video/ritorno-twitch.mp4", titolo: "Il mio ritorno su Twitch", categoria: "trailer" },
+    { tipo: "file", id: "assets/video/futurgamer-ritorno.mp4", copertina: "assets/video/futurgamer-ritorno.jpg", titolo: "Il mio ritorno su Twitch", categoria: "trailer" },
     { tipo: "file", id: "assets/video/legio-tactical.mp4", copertina: "assets/video/legio-tactical.jpg", titolo: "Legio Tactical, la nuova app", categoria: "trailer" }
   ],
 

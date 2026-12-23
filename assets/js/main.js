@@ -202,7 +202,7 @@
     if (!sez) return;
     if (!sicuro(L.trailer)) { sez.hidden = true; return; }
     $("#live-trailer-titolo").textContent = L.titoloTrailer || "Trailer";
-    $("#live-trailer-box").innerHTML = '<video src="' + esc(L.trailer) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(L.titoloTrailer) + '"></video>';
+    $("#live-trailer-box").innerHTML = '<video src="' + esc(L.trailer) + (sicuro(L.copertinaTrailer) ? '" poster="' + esc(L.copertinaTrailer) : '#t=0.1') + '" controls playsinline preload="metadata" aria-label="' + esc(L.titoloTrailer) + '"></video>';
   }
   function renderHome() {
     var el = $("#hero-home");
@@ -233,7 +233,7 @@
     if (v2) {
       if (sicuro(H.videoSecondo)) {
         $("#video-secondo-titolo").textContent = H.titoloVideoSecondo || "Video";
-        $("#video-secondo-box").innerHTML = '<video src="' + esc(H.videoSecondo) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideoSecondo) + '"></video>';
+        $("#video-secondo-box").innerHTML = '<video src="' + esc(H.videoSecondo) + (sicuro(H.copertinaSecondo) ? '" poster="' + esc(H.copertinaSecondo) : '#t=0.1') + '" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideoSecondo) + '"></video>';
       } else v2.hidden = true;
     }
     var pres = $("#presentazione-testo");
