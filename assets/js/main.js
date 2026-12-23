@@ -226,7 +226,7 @@
     if (vr) {
       if (sicuro(H.videoRitorno)) {
         $("#video-ritorno-titolo").textContent = H.titoloVideo || "Il ritorno";
-        $("#video-ritorno-box").innerHTML = '<video src="' + esc(H.videoRitorno) + '#t=0.1" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideo) + '"></video>';
+        $("#video-ritorno-box").innerHTML = '<video src="' + esc(H.videoRitorno) + (sicuro(H.copertinaRitorno) ? '" poster="' + esc(H.copertinaRitorno) : '#t=0.1') + '" controls playsinline preload="metadata" aria-label="' + esc(H.titoloVideo) + '"></video>';
       } else vr.hidden = true;
     }
     var v2 = $("#video-secondo");
@@ -392,7 +392,7 @@
       return '<div class="embed-verticale" data-src="https://www.tiktok.com/embed/v2/' + encodeURIComponent(id) + '" data-fonte="TikTok"></div>';
     }
     if (v.tipo === "file" && sicuro(id)) {
-      return '<div class="embed-16-9"><video src="' + esc(id) + '#t=0.1" controls playsinline preload="metadata"></video></div>';
+      return '<div class="embed-16-9"><video src="' + esc(id) + (sicuro(v.copertina) ? '" poster="' + esc(v.copertina) : '#t=0.1') + '" controls playsinline preload="metadata"></video></div>';
     }
     return "";
   }

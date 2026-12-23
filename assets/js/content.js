@@ -64,8 +64,10 @@ window.SITE = {
     /* Frase sotto il motto. Lasciala vuota "" se non la vuoi. */
     sottotitolo: "Live su Twitch · Clip su TikTok · Community su Discord",
     /* Video del ritorno mostrato in homepage ("" per nasconderlo) */
-    videoRitorno: "assets/video/ritorno.mp4",
-    titoloVideo: "Il ritorno di FuturGamerOfficial e la nuova app",
+    videoRitorno: "assets/video/legio-tactical.mp4",
+    /* Immagine di copertina del video ("" per nessuna) */
+    copertinaRitorno: "assets/video/legio-tactical.jpg",
+    titoloVideo: "Legio Tactical, la nuova app",
     /* Secondo video in homepage, sotto il primo ("" per nasconderlo) */
     videoSecondo: "assets/video/ritorno-twitch.mp4",
     titoloVideoSecondo: "Il mio ritorno su Twitch"
@@ -237,7 +239,7 @@ Non importa se sei un veterano o un nuovo pilota: il tuo posto potrebbe essere q
      Esempio: { tipo: "tiktok", id: "7300000000000000000", titolo: "Clip epica", categoria: "clip" } */
   video: [
     { tipo: "file", id: "assets/video/ritorno-twitch.mp4", titolo: "Il mio ritorno su Twitch", categoria: "trailer" },
-    { tipo: "file", id: "assets/video/ritorno.mp4", titolo: "Il ritorno di FuturGamerOfficial e la nuova app", categoria: "trailer" }
+    { tipo: "file", id: "assets/video/legio-tactical.mp4", copertina: "assets/video/legio-tactical.jpg", titolo: "Legio Tactical, la nuova app", categoria: "trailer" }
   ],
 
   /* ---------------- ARCHIVIO VIDEO (pagina "Archivio") ----------------
